@@ -33,6 +33,8 @@ func create_platform_body(rect: Rect2) -> void:
 	var body=StaticBody2D.new()
 	body.position=rect.get_center()
 	body.collision_layer=32 if rect.size.y<100 else 1
+	if game.stage==0 and body.collision_layer==32:
+		body.set_meta("behind_yard_train",true)
 	body.collision_mask=0
 	var shape=CollisionShape2D.new()
 	var box=RectangleShape2D.new()

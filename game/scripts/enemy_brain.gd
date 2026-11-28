@@ -10,6 +10,8 @@ const NAMES={"sword":"突击剑兵","rifle":"连射弩手","shield":"盾卫","ho
 const ARMOR={"sword":2.0,"rifle":0.0,"shield":8.0,"hound":0.0,"caster":1.0,"drone":1.0,"lancer":4.0,"bomber":2.0,"boss":5.0}
 const RESIST={"sword":0.05,"rifle":0.2,"shield":0.05,"hound":0.15,"caster":0.6,"drone":0.25,"lancer":0.2,"bomber":0.35,"boss":0.25}
 var game: Node
+const FRONT_DEPTH=7
+const REAR_PLATFORM_DEPTH=3
 var visual: AnimatedSprite2D
 var kind="sword"
 var hp=32.0
@@ -70,7 +72,7 @@ func _ready() -> void:
 	visual=Visual.new();add_child(visual)
 	visual.configure(kind,1.6 if kind=="boss" else 0.58 if kind=="hound" else 0.7 if flying() else 0.76)
 	var flash=ShaderMaterial.new();flash.shader=load("res://scripts/hit_flash.gdshader");visual.material=flash
-	z_index=7;origin=position
+	z_index=FRONT_DEPTH;origin=position
 	cooldown=randf_range(0.65,1.8);flight_phase=randf()*TAU
 
 func flying() -> bool:return kind in ["drone","bomber"]
@@ -140,6 +142,7 @@ func _physics_process(dt: float) -> void:
 	salvos=salvos.filter(func(s):return s.wait>0)
 	var previous=position
 	move_and_slide()
+	update_yard_depth()
 	nav.record_motion(previous,dt)
 	if rush_time>0 and (is_on_wall() or kind=="boss" and (position.x<4175 or position.x>5425)):
 		for prop in game.combat.props:
@@ -162,6 +165,17 @@ func _physics_process(dt: float) -> void:
 	else:visual.pose("move" if nav.actual_speed>12 else "idle",facing,1.5 if kind in ["lancer","hound"] else 1.0)
 	visual.modulate=Color(0.8,0.9,1) if vulnerability>0 else Color.WHITE
 	queue_redraw()
+
+func update_yard_depth() -> void:
+	if game.stage!=0 or flying() or not is_on_floor():return
+	# Keep the launch surface's depth while airborne. On landing, the same
+	# collider that holds the enemy's feet determines which side of the train it is on.
+	for i in get_slide_collision_count():
+		var contact=get_slide_collision(i)
+		if contact.get_normal().dot(Vector2.UP)<cos(floor_max_angle):continue
+		var surface=contact.get_collider()
+		z_index=REAR_PLATFORM_DEPTH if is_instance_valid(surface) and surface.has_meta("behind_yard_train") else FRONT_DEPTH
+		return
 
 func can_commit() -> bool:
 	if kind=="boss":return true
