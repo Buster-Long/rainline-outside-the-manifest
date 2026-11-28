@@ -1,0 +1,15 @@
+{
+  "source": "E:\\YJ\\Arknights\\Arknights_Data\\sharedassets0.assets",
+  "source_sha256": "bd443b8bf79827210a758180f0be5b3e3854e81fe4b1bdf849a8d18c41728330",
+  "texture": "cursor_small",
+  "path_id": "11",
+  "size": [
+    48,
+    48
+  ],
+  "hotspot": [
+    7,
+    4
+  ],
+  "processing": "Original Texture2D PNG; no redrawing."
+}

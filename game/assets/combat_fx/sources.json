@@ -1,0 +1,400 @@
+{
+  "blade": {
+    "source": "work\\combat_fx_selected\\texas2\\texas2_01.png",
+    "original_texture": "texas2_01",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "96cacefa077362c0cfa6275c8623e85a9e1b785c01ddacb4d9cf08664396f0bc"
+  },
+  "cross": {
+    "source": "work\\combat_fx_selected\\texas2\\texas2_04.png",
+    "original_texture": "texas2_04",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "3105a2cd19fe31652a85374c876685a081b902022a47b8889f9acd73ae087ce3"
+  },
+  "sword": {
+    "source": "work\\combat_fx_selected\\texas2\\texas2_lt_06.png",
+    "original_texture": "texas2_lt_06",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "mix",
+    "size": [
+      449,
+      66
+    ],
+    "sha256": "5d9852f7fd699aee3ae37b0453b1f0d0f2cecdd51569bef16692b618381c15a4",
+    "crop": [
+      25,
+      58,
+      474,
+      124
+    ]
+  },
+  "swords": {
+    "source": "work\\combat_fx_selected\\texas2\\texas2_lt_03.png",
+    "original_texture": "texas2_lt_03",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "mix",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "932917ccb630f19cf141478e9565b2b565b519aef3d535b6fecfd8e127d0fb73"
+  },
+  "dust": {
+    "source": "work\\combat_fx_selected\\common\\smoke_49.png",
+    "original_texture": "smoke_49",
+    "grid": [
+      8,
+      8
+    ],
+    "blend": "mix",
+    "size": [
+      512,
+      512
+    ],
+    "sha256": "1560cd2687c85d6e2fb33f24872dd05b95a2905e9df10b9fbdfa764105245b67"
+  },
+  "spark": {
+    "source": "work\\combat_fx_selected\\amiya\\star_14.png",
+    "original_texture": "star_14",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "1c60043bc8f18abb7e7c462b5d95e7e89b66127d31983d419013ed7e40793a40"
+  },
+  "shot": {
+    "source": "work\\combat_fx_selected\\amiya\\trail_08.png",
+    "original_texture": "trail_08",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "c3d27b0165fb0e84fc74c4c4d2cf1ccf67e9d056fd2474e4ab70314f37c74484"
+  },
+  "muzzle": {
+    "source": "work\\combat_fx_selected\\amiya\\trail_05.png",
+    "original_texture": "trail_05",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "3a58789d2409692e36a168202c5fc4ef54bd883a50db204704c2d598ea09a6fe"
+  },
+  "arts": {
+    "source": "work\\combat_fx_selected\\amiya\\migong_01.png",
+    "original_texture": "migong_01",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "mix",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "bdc5ee8405102c5711c9f7a9d1e29c48b763efb2afade969e343eb719e33782a"
+  },
+  "arts_light": {
+    "source": "work\\combat_fx_selected\\amiya\\trail_31.png",
+    "original_texture": "trail_31",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "76d770abf650405ef2ed5e65f95a2176345d3edf4146b97a07d45e31011c4a77"
+  },
+  "lightning": {
+    "source": "work\\combat_fx_selected\\amiya\\shangdian_04.png",
+    "original_texture": "shangdian_04",
+    "grid": [
+      2,
+      2
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "b66ffb068721b8eafad16096a3fd3169dd10898485f42ba36be0f3dac3d24712"
+  },
+  "tentacle": {
+    "source": "work\\combat_fx_selected\\mizuki\\mizuki_04.png",
+    "original_texture": "mizuki_04",
+    "grid": [
+      4,
+      4
+    ],
+    "blend": "mix",
+    "size": [
+      512,
+      512
+    ],
+    "sha256": "70e0148a04ab892045974241368d23742798087c6b02cd2421221891bd6c796f"
+  },
+  "tide": {
+    "source": "work\\combat_fx_selected\\mizuki\\mizuki_06_sk.png",
+    "original_texture": "mizuki_06_sk",
+    "grid": [
+      4,
+      4
+    ],
+    "blend": "mix",
+    "size": [
+      512,
+      512
+    ],
+    "sha256": "d3c0ec7d5178bed6b1d4ea23df25bce3883c148aaa0beba0035b3812f1986297"
+  },
+  "water": {
+    "source": "work\\combat_fx_selected\\mizuki\\mizuki_08.png",
+    "original_texture": "mizuki_08",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      64
+    ],
+    "sha256": "2de1748e4bc35c7166ffedd77d5a67a9c4e39edf727e9bdec6e285f30510df04"
+  },
+  "heal": {
+    "source": "work\\combat_fx_selected\\kalts\\char_kalts_xx_02.png",
+    "original_texture": "char_kalts_xx_02",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "7c24d7203a07dbebb3c749ab39ee8560344ab40f654f5a1b638ffe21a2f1934b"
+  },
+  "crystal": {
+    "source": "work\\combat_fx_selected\\kalts\\char_kalts_xx_09.png",
+    "original_texture": "char_kalts_xx_09",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "mix",
+    "size": [
+      128,
+      128
+    ],
+    "sha256": "b545bd517a11bcb9ff0774c163b3f690c91b73dd176cf7dec087a441856933b2"
+  },
+  "beam": {
+    "source": "work\\combat_fx_selected\\kalts\\char_kalts_xx_03.png",
+    "original_texture": "char_kalts_xx_03",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "f0f5787426754d46d178510ab3438b4e41a0d00e6f8f6a60e46d34932ce41b76"
+  },
+  "blade_haze": {
+    "source": "work\\combat_fx_selected\\texas2\\texas2_lt_07.png",
+    "original_texture": "texas2_lt_07",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "0a035a1eb9942b810fe01cd11450a9b809e2a2e9a0bd45b84af43de27e56bd95"
+  },
+  "pool": {
+    "source": "work\\combat_fx_selected\\mizuki\\mizuki_11.png",
+    "original_texture": "mizuki_11",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "45b4d359ee90cfc2420e8fcda5308f1d2345a327f3de686c67137bdabf06cd3b"
+  },
+  "shock": {
+    "source": "work\\combat_fx_selected\\texas2\\texas2_lt_09.png",
+    "original_texture": "texas2_lt_09",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      512,
+      512
+    ],
+    "sha256": "9c4ae6d606c1bf75bb450f0c875e06d4ebf9810b0122cdf03e3e65dc66515126"
+  },
+  "explosion": {
+    "source": "work\\combat_fx_selected\\common\\fire_02.png",
+    "original_texture": "fire_02",
+    "grid": [
+      4,
+      4
+    ],
+    "blend": "mix",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "6a709408f4f17dc5e38e92baa3acb22069b3e106c9afd5e4d6be64d53bcb2503"
+  },
+  "embers": {
+    "source": "work\\combat_fx_selected\\common\\fire_01.png",
+    "original_texture": "fire_01",
+    "grid": [
+      4,
+      4
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "0bcdacb9f4bfcf95d6de5062df6ef8cd65952c73743e463e6e27958d61790bfa"
+  },
+  "impact": {
+    "source": "work\\combat_fx_selected\\common\\smoke_49_2.png",
+    "original_texture": "smoke_49_2",
+    "grid": [
+      8,
+      8
+    ],
+    "blend": "add",
+    "size": [
+      512,
+      512
+    ],
+    "sha256": "3fb026c1a1446481f9c5c8580caf1442577a62272993894446daf38d88e51192"
+  },
+  "smoke": {
+    "source": "work\\combat_fx_selected\\common\\smoke_25.png",
+    "original_texture": "smoke_25",
+    "grid": [
+      8,
+      8
+    ],
+    "blend": "mix",
+    "size": [
+      512,
+      512
+    ],
+    "sha256": "56407fa4d7778d41f6fe9c3c6c6453d36c67831ae12d0d3636e350a5180f9fea"
+  },
+  "shadow": {
+    "source": "work\\combat_fx_selected\\amiya\\mask_03.png",
+    "original_texture": "mask_03",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "mix",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "a00dde2d0574b06ffb2a99af69ec0f342b8b775a2ba5fe9008704f1f1e6178d2"
+  },
+  "rain": {
+    "source": "work\\combat_fx_selected\\amiya\\blood_05.png",
+    "original_texture": "blood_05",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "9bc9c03bbdd3a610aca4d00725d9631fc1708df24a1129fe4c6dee1e32eb92e4"
+  },
+  "electric": {
+    "source": "work\\combat_fx_selected\\amiya\\shangdian_04.png",
+    "original_texture": "shangdian_04",
+    "grid": [
+      2,
+      2
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "b66ffb068721b8eafad16096a3fd3169dd10898485f42ba36be0f3dac3d24712"
+  },
+  "waterflow": {
+    "source": "work\\combat_fx_selected\\amiya\\water_05.png",
+    "original_texture": "water_05",
+    "grid": [
+      1,
+      1
+    ],
+    "blend": "add",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "13009f49e42831a9b0d7f96aff09d8b0b125ceb43b7d06ad67e8b0fbafb592a9"
+  }
+}

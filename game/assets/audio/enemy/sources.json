@@ -1,0 +1,27 @@
+{
+  "crossbow": {
+    "source": "E:\\Stronghold-Protocol\\public\\assets\\audio\\sfx\\enemy\\e_atk\\e_atk_crossbow_d.mp3",
+    "sha256": "230485e25b7aef2a8eb511d6b83d12780b38a100d37483ae30e3a839c3748020",
+    "usage": "Original enemy sound from existing client extraction; copied read-only."
+  },
+  "hound": {
+    "source": "E:\\Stronghold-Protocol\\public\\assets\\audio\\sfx\\enemy\\e_atk\\e_atk_gopro_1.mp3",
+    "sha256": "0e0fb0603709951510fd6690dd9183905d91cdfa3630842d31aedcf1340f5d60",
+    "usage": "Original enemy sound from existing client extraction; copied read-only."
+  },
+  "hammer": {
+    "source": "E:\\Stronghold-Protocol\\public\\assets\\audio\\sfx\\enemy\\e_atk\\e_atk_mace_n.mp3",
+    "sha256": "be7763648b1cc0d491bc5aecef47c7ef3b8a50c557373443668ade1a0c296661",
+    "usage": "Original enemy sound from existing client extraction; copied read-only."
+  },
+  "arts": {
+    "source": "E:\\Stronghold-Protocol\\public\\assets\\audio\\sfx\\enemy\\e_atk\\e_atk_magic_n.mp3",
+    "sha256": "e32aed75d9553604f76e34420b85096cfd5d07c3900834fcae68d88aca083f70",
+    "usage": "Original enemy sound from existing client extraction; copied read-only."
+  },
+  "lancer": {
+    "source": "E:\\Stronghold-Protocol\\public\\assets\\audio\\sfx\\enemy\\e_atk\\e_atk_chargeboost.mp3",
+    "sha256": "f6c3f2dbbd579f01b0e4fa0c1c4cd70e084100fce4ba08f770057054384a966d",
+    "usage": "Original enemy sound from existing client extraction; copied read-only."
+  }
+}

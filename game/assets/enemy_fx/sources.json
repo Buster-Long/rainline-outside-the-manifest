@@ -1,0 +1,52 @@
+{
+  "warning_ring": {
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "texture": "ray_08",
+    "asset_file": "CAB-1512fc0efbde6852b5d5a28ec9cec589",
+    "path_id": "4060294991387140686",
+    "crop": null,
+    "adaptation": "Sprite projection and native texture particle, no SVG or painted replacement."
+  },
+  "ground_wave": {
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "texture": "trail_47_C",
+    "asset_file": "CAB-fe644cd0cf84f312dc9d6de3bfc17d34",
+    "path_id": "-4032812810061081482",
+    "crop": null,
+    "adaptation": "Sprite projection and native texture particle, no SVG or painted replacement."
+  },
+  "laser_trail": {
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\lazerd.ab",
+    "source_sha256": "332deac09586951fc75de6fcc640b69251e7d641878f2b008f769030d85c565e",
+    "texture": "mask_08",
+    "asset_file": "CAB-e84f21f11e2f02b7a55cfc5deb46cc91",
+    "path_id": "8342967384062110543",
+    "crop": null,
+    "adaptation": "Sprite projection and native texture particle, no SVG or painted replacement."
+  },
+  "laser_round": {
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\lazerd.ab",
+    "source_sha256": "332deac09586951fc75de6fcc640b69251e7d641878f2b008f769030d85c565e",
+    "texture": "lazerd_02",
+    "asset_file": "CAB-e84f21f11e2f02b7a55cfc5deb46cc91",
+    "path_id": "-8383949893789497160",
+    "crop": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "adaptation": "Sprite projection and native texture particle, no SVG or painted replacement."
+  },
+  "ground_arc": {
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "texture": "shangdian_05",
+    "asset_file": "CAB-9e18acd2831f8cef6fdd0163df5a3104",
+    "path_id": "-4212809764480696280",
+    "crop": null,
+    "adaptation": "Sprite projection and native texture particle, no SVG or painted replacement."
+  }
+}

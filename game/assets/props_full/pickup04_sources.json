@@ -1,0 +1,16 @@
+[
+  {
+    "name": "furni_gangster_file_01",
+    "file": "models/furni_gangster_file_01_d7f84891.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_gangster.ab",
+    "sha256": "d3d567aa049cb98713c7048a07afda0352a53a0d49c78ca43f0d2ae4c0b1cc84",
+    "displayName": "家族机密档案"
+  },
+  {
+    "name": "furni_icu_sampleStorage_01",
+    "file": "models/furni_icu_sampleStorage_01_d9a08349.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_icu.ab",
+    "sha256": "40088ba0153903dccecc292111fef2bf7b7ebbb84d2c36eacb825f432a8c52e6",
+    "displayName": "真空恒温储存箱"
+  }
+]

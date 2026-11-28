@@ -1,0 +1,440 @@
+{
+  "locomotion_sources.json": [
+    {
+      "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\amiya\\0\\build_char_002_amiya_epoque_4.skel",
+      "sda": "-7800629911602978652",
+      "name": "build_char_002_amiya_epoque#4_SkeletonData",
+      "pages": [
+        {
+          "file": "build_char_002_amiya_epoque_4.png",
+          "pma": true
+        }
+      ],
+      "role": "amiya",
+      "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+      "source_sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+      "dependencies": 7
+    },
+    {
+      "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\kaltsit\\0\\build_char_003_kalts_boc_6.skel",
+      "sda": "2707845299877941470",
+      "name": "build_char_003_kalts_boc#6_SkeletonData",
+      "pages": [
+        {
+          "file": "build_char_003_kalts_boc_6.png",
+          "pma": true
+        }
+      ],
+      "role": "kaltsit",
+      "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_003_kalts.ab",
+      "source_sha256": "70257ae681650cfd40ee93748f0dfbe2f85446d695aaa40215c880f413f67a9c",
+      "dependencies": 7
+    }
+  ],
+  "mirror_locomotion_sources.json": [
+    {
+      "role": "texas",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/1028_texas2/build_char_1028_texas2.atlas",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\texas\\0\\build_char_1028_texas2.atlas",
+      "bytes": 12783,
+      "sha256": "24b132892c353dbf9cd091a2b7f56761aa1b8ad6dde7c46f2e4ae1f51c47d3d8"
+    },
+    {
+      "role": "texas",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/1028_texas2/build_char_1028_texas2.png",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\texas\\0\\build_char_1028_texas2.png",
+      "bytes": 544719,
+      "sha256": "88be4839f67152c0e0d2576fd09ceb16e1239a527e3cccb40bed74a27749f114"
+    },
+    {
+      "role": "texas",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/1028_texas2/build_char_1028_texas2.skel",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\texas\\0\\build_char_1028_texas2.skel",
+      "bytes": 221884,
+      "sha256": "9a9b422759bac94961da7160bf5361f9e9d06a517cbd2c72107268833002a87b"
+    },
+    {
+      "role": "mizuki",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/437_mizuki/build_char_437_mizuki.atlas",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\mizuki\\0\\build_char_437_mizuki.atlas",
+      "bytes": 11845,
+      "sha256": "be22c37d8dd425da7e28a4abe5ccef88956260d4d37283577119dd26438e00d2"
+    },
+    {
+      "role": "mizuki",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/437_mizuki/build_char_437_mizuki.png",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\mizuki\\0\\build_char_437_mizuki.png",
+      "bytes": 390173,
+      "sha256": "72f532800b0837f50c52d45183ade431e1052b5d7328b857a05c19f64b1f73c3"
+    },
+    {
+      "role": "mizuki",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/437_mizuki/build_char_437_mizuki.skel",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\mizuki\\0\\build_char_437_mizuki.skel",
+      "bytes": 377405,
+      "sha256": "b56e9a72e89d8fbdf9c89fa0b857878c49479a7cb23cbb2b62c2813bf5afcef9"
+    },
+    {
+      "role": "exusiai",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/103_angel/build_char_103_angel.atlas",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\exusiai\\0\\build_char_103_angel.atlas",
+      "bytes": 4058,
+      "sha256": "f86f0c5430194ce9db63b461511b100d5e5c3eba5d56d4542998ba1ba76129f7"
+    },
+    {
+      "role": "exusiai",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/103_angel/build_char_103_angel.png",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\exusiai\\0\\build_char_103_angel.png",
+      "bytes": 154766,
+      "sha256": "b3844018ca19b7c56c13ebeab7ec06b701f4d477b6912f6da299d3aa6d075e13"
+    },
+    {
+      "role": "exusiai",
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/103_angel/build_char_103_angel.skel",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\exusiai\\0\\build_char_103_angel.skel",
+      "bytes": 81856,
+      "sha256": "55850a5b73f312eb1fa5bc164da42e9baae6545540cd4c0191476196b57caec7"
+    }
+  ],
+  "amiya_default_source.json": [
+    {
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/002_amiya/build_char_002_amiya.atlas",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\amiya_default\\0\\build_char_002_amiya.atlas",
+      "sha256": "696114f96f2a2366fc4a373bd1d08c7569f9eb279305347364ffd629eab9d9b5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/002_amiya/build_char_002_amiya.png",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\amiya_default\\0\\build_char_002_amiya.png",
+      "sha256": "618d7ce9cc18e4ef46cb5f513ffebc0b6b7b7e08f8e0f12a7abb3ff93547d7e4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/isHarryh/Ark-Models/main/models/002_amiya/build_char_002_amiya.skel",
+      "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\locomotion\\amiya_default\\0\\build_char_002_amiya.skel",
+      "sha256": "41908ed5c73ed9c5b5616a7c45d61275c29319fbb6a46068df5a4d0c6f5c7bff"
+    }
+  ],
+  "mon3tr_sources.json": {
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\token_10002_kalts_mon3tr.ab",
+    "records": [
+      {
+        "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\combat_native\\mon3tr\\token_10002_kalts_mon3tr_boc_6.skel",
+        "sda": "3237982626885799990",
+        "name": "token_10002_kalts_mon3tr_boc#6_SkeletonData",
+        "pages": [
+          {
+            "file": "token_10002_kalts_mon3tr_boc_6.png",
+            "pma": true
+          }
+        ]
+      }
+    ]
+  },
+  "amiya_combat": [
+    {
+      "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/main/spine/char_002_amiya/char_002_amiya/Front/char_002_amiya.atlas",
+      "sha256": "85c7b44351306fb0e14da849db84f31f0a566519be3390a6e143ff0a8590b2a9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/main/spine/char_002_amiya/char_002_amiya/Front/char_002_amiya.png",
+      "sha256": "90a971ac4bec2e1360668c7a32c2262f9342ddcea6663e5755b47a2a6255d22f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/main/spine/char_002_amiya/char_002_amiya/Front/char_002_amiya.skel",
+      "sha256": "db049b479a3812517419c60d29751a6d7193c174fd128718bcaecc67fe064284"
+    }
+  ],
+  "selected_moves": {
+    "amiya": {
+      "source": "Move",
+      "source_file": "/work/combat_native/locomotion/amiya_default/0/build_char_002_amiya.skel",
+      "duration": 1.1333333253860474,
+      "count": 28,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Interact",
+            "duration": 1
+          },
+          {
+            "name": "Move",
+            "duration": 1.1333333253860474
+          },
+          {
+            "name": "Relax",
+            "duration": 1
+          },
+          {
+            "name": "Sit",
+            "duration": 8
+          },
+          {
+            "name": "Sleep",
+            "duration": 3
+          }
+        ],
+        "scale": 0.3207636255752546,
+        "bounds": {
+          "x": -146.49920654296875,
+          "y": -449.09014892578125,
+          "w": 245.52786254882812,
+          "h": 452.04626846313477
+        }
+      }
+    },
+    "kaltsit": {
+      "source": "Move",
+      "source_file": "/work/combat_native/locomotion/kaltsit/0/build_char_003_kalts_boc_6.skel",
+      "duration": 2.6666667461395264,
+      "count": 65,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Interact",
+            "duration": 1.8666666746139526
+          },
+          {
+            "name": "Move",
+            "duration": 2.6666667461395264
+          },
+          {
+            "name": "Relax",
+            "duration": 2.6666667461395264
+          },
+          {
+            "name": "Sit",
+            "duration": 1.3333333730697632
+          },
+          {
+            "name": "Sleep",
+            "duration": 2
+          },
+          {
+            "name": "Special",
+            "duration": 6.0333333015441895
+          }
+        ],
+        "scale": 0.32261817643554974,
+        "bounds": {
+          "x": -213.2109832763672,
+          "y": -409.726806640625,
+          "w": 644.3182830810547,
+          "h": 449.4477081298828
+        }
+      }
+    },
+    "texas": {
+      "source": "Move",
+      "source_file": "/work/combat_native/locomotion/texas/0/build_char_1028_texas2.skel",
+      "duration": 1.3333333730697632,
+      "count": 33,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Interact",
+            "duration": 1.6666666269302368
+          },
+          {
+            "name": "Move",
+            "duration": 1.3333333730697632
+          },
+          {
+            "name": "Relax",
+            "duration": 4
+          },
+          {
+            "name": "Sit",
+            "duration": 4
+          },
+          {
+            "name": "Sleep",
+            "duration": 4
+          }
+        ],
+        "scale": 0.3574656424582086,
+        "bounds": {
+          "x": -167.998046875,
+          "y": -403.92608642578125,
+          "w": 329.55296325683594,
+          "h": 405.63338899612427
+        }
+      }
+    },
+    "mizuki": {
+      "source": "Move",
+      "source_file": "/work/combat_native/locomotion/mizuki/0/build_char_437_mizuki.skel",
+      "duration": 5.333333492279053,
+      "count": 96,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Interact",
+            "duration": 2
+          },
+          {
+            "name": "Move",
+            "duration": 5.333333492279053
+          },
+          {
+            "name": "Relax",
+            "duration": 13.333333015441895
+          },
+          {
+            "name": "Sit",
+            "duration": 13.333333015441895
+          },
+          {
+            "name": "Sleep",
+            "duration": 10.666666984558105
+          }
+        ],
+        "scale": 0.3597111980101523,
+        "bounds": {
+          "x": -157.79393005371094,
+          "y": -398.643310546875,
+          "w": 261.6979293823242,
+          "h": 403.10115671157837
+        }
+      }
+    },
+    "exusiai": {
+      "source": "Move",
+      "source_file": "/work/combat_native/locomotion/exusiai/0/build_char_103_angel.skel",
+      "duration": 2.4000000953674316,
+      "count": 58,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Interact",
+            "duration": 1
+          },
+          {
+            "name": "Move",
+            "duration": 2.4000000953674316
+          },
+          {
+            "name": "Relax",
+            "duration": 3
+          },
+          {
+            "name": "Sit",
+            "duration": 8.333333015441895
+          },
+          {
+            "name": "Sleep",
+            "duration": 3
+          }
+        ],
+        "scale": 0.3596460862023828,
+        "bounds": {
+          "x": -170.83477783203125,
+          "y": -402.180419921875,
+          "w": 291.98338317871094,
+          "h": 403.17413580417633
+        }
+      }
+    },
+    "sword": {
+      "source": "Run_Loop",
+      "source_file": "/old/assets/spine/enemy/enemy_1043_zomsbr/enemy_1043_zomsabr.skel",
+      "duration": 0.800000011920929,
+      "count": 20,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Attack",
+            "duration": 1
+          },
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Die",
+            "duration": 1
+          },
+          {
+            "name": "Idle",
+            "duration": 1
+          },
+          {
+            "name": "Run_Loop",
+            "duration": 0.800000011920929
+          }
+        ],
+        "scale": 0.3952694368208923,
+        "bounds": {
+          "x": -121.32170104980469,
+          "y": -362.0734558105469,
+          "w": 381.0630645751953,
+          "h": 366.8383803367615
+        }
+      }
+    },
+    "shield": {
+      "source": "Move_Loop",
+      "source_file": "/old/assets/spine/enemy/enemy_1006_shield/enemy_1006_shield.skel",
+      "duration": 1.2000000476837158,
+      "count": 29,
+      "normalization": {
+        "anims": [
+          {
+            "name": "Attack",
+            "duration": 1
+          },
+          {
+            "name": "Default",
+            "duration": 0
+          },
+          {
+            "name": "Die",
+            "duration": 0.8999999761581421
+          },
+          {
+            "name": "Idle",
+            "duration": 2
+          },
+          {
+            "name": "Move_Begin",
+            "duration": 0.20000000298023224
+          },
+          {
+            "name": "Move_End",
+            "duration": 0.23333333432674408
+          },
+          {
+            "name": "Move_Loop",
+            "duration": 1.2000000476837158
+          }
+        ],
+        "scale": 0.3696713781656725,
+        "bounds": {
+          "x": -182.315185546875,
+          "y": -383.5742492675781,
+          "w": 335.39268493652344,
+          "h": 392.24026679992676
+        }
+      }
+    }
+  },
+  "rejected": "Amiya epoque Move is a delivery scooter; it is not used in the current game."
+}

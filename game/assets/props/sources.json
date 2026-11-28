@@ -1,0 +1,58 @@
+[
+  {
+    "name": "furni_trainStation_pillar_01",
+    "file": "models/furni_trainStation_pillar_01_41c55481.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "d0a32ffd3fe23df734bff8ac6d258b9cb43190bd3e2574720b7ff90a4765f93c",
+    "displayName": "站台立柱"
+  },
+  {
+    "name": "furni_trainStation_bench_01",
+    "file": "models/furni_trainStation_bench_01_77c713e7.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "93706c410382ac5296f20456db0efea1daac33c48dc7fb1c2d70397aa60f6ffa",
+    "displayName": "站台长椅"
+  },
+  {
+    "name": "furni_trainStation_clock_01",
+    "file": "models/furni_trainStation_clock_01_6eb38ea2.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "864a187fb8432e6124c71b8f69d8fcb4c854d62a43694668c4b5d4d6a2e2d700",
+    "displayName": "站台时钟"
+  },
+  {
+    "name": "furni_trainStation_ticketOffice_01",
+    "file": "models/furni_trainStation_ticketOffice_01_6f1e7473.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "a5a26221c965c99736c230e2ef28b812cfc28ad0d4e815bd238782e1122ef855",
+    "displayName": "移动售票亭"
+  },
+  {
+    "name": "furni_trainStation_boxshelf_01",
+    "file": "models/furni_trainStation_boxshelf_01_c8de2166.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "2c229da1531134c3d2185edac6d893f3487dd6c1f1177ba6a8bd21b4fc97dfbd",
+    "displayName": "古典行李车"
+  },
+  {
+    "name": "furni_trainStation_steamEngine_01",
+    "file": "models/furni_trainStation_steamEngine_01_8d30cb08.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "268f3122b196b87f30860a3b86f8606fadc08f252a02348957f7bd643f4cf618",
+    "displayName": "古旧蒸汽机"
+  },
+  {
+    "name": "furni_shuttle_console_01",
+    "file": "models/furni_shuttle_console_01_192405d9.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "268eb8148264b183242acd2c9ab41da1e65dccf83d04d16c3a9bf3f56b2e88b9",
+    "displayName": "非常简单控制台"
+  },
+  {
+    "name": "furni_shuttle_metercabinet_01",
+    "file": "models/furni_shuttle_metercabinet_01_43d0ff2a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "3b61abee1b74f8c261a6b85739e3b76599578c727b77328816d2c6be987a11c6",
+    "displayName": "很危险电源柜"
+  }
+]

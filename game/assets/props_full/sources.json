@@ -1,0 +1,415 @@
+[
+  {
+    "name": "furni_Airship_bench_01",
+    "file": "models/furni_Airship_bench_01_fa81e8c2.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "91590340f343020e551eab39ce0b844f209d0c1e51346c762538c26b812b2bc9",
+    "displayName": "钢制长椅"
+  },
+  {
+    "name": "furni_Airship_catalogstand_01",
+    "file": "models/furni_Airship_catalogstand_01_f7e9cd22.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "0c3d35d9b885c4deca26d710bbf3975610992e8943e2d351b0180fde33c81d6b",
+    "displayName": "艇内工作台"
+  },
+  {
+    "name": "furni_Airship_ceilinglamp_01",
+    "file": "models/furni_Airship_ceilinglamp_01_3a09a67a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "88c246fbf8a91ec71ce5fed965f586f4dc7deced694fe344c5f0f86bdd8093a8",
+    "displayName": "“阴影中的光芒”"
+  },
+  {
+    "name": "furni_Airship_ceilingtrumpet_01",
+    "file": "models/furni_Airship_ceilingtrumpet_01_3fdd5d5f.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "fc78f5a19cfc0641bc24062ca2a98f0deaf2691f72a6ce3ca1ed38f32f40e210",
+    "displayName": "广播喇叭"
+  },
+  {
+    "name": "furni_Airship_controldesk_01",
+    "file": "models/furni_Airship_controldesk_01_ce9cdb0b.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "9b0873d82f784c54b80de4bc3b7a1d819d7ea4de43cddc0b2bcd77c2a0c4f682",
+    "displayName": "仪器控制台"
+  },
+  {
+    "name": "furni_Airship_decklocker_01",
+    "file": "models/furni_Airship_decklocker_01_3e600d96.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "3d523c5fe70b4447f5b310adf9b7d059c02eaea0b6f0e5408f80da0408ffb5f8",
+    "displayName": "钢制置物架"
+  },
+  {
+    "name": "furni_Airship_faxmachine_01",
+    "file": "models/furni_Airship_faxmachine_01_686f686c.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "8abce71110cc2bf7e434197e7d2b50a71a7f6f096f9772cc0591b4963392243f",
+    "displayName": "加密通讯仪"
+  },
+  {
+    "name": "furni_Airship_partitiondesk_01",
+    "file": "models/furni_Airship_partitiondesk_01_4e17b11c.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "fc01a981d9213ef97d7b1fcdab00a0387f2270cf06f3938a1cda19ca0529cad4",
+    "displayName": "钢制带桌隔断"
+  },
+  {
+    "name": "furni_Airship_partitionwall_01",
+    "file": "models/furni_Airship_partitionwall_01_01d4666a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "30a66f5665297e07f7e8db1415a76b8d6307c315e61e55e92212a3871e87c01d",
+    "displayName": "实心钢隔断"
+  },
+  {
+    "name": "furni_Airship_pillar_01",
+    "file": "models/furni_Airship_pillar_01_6776bf8a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "ecb4cd53e8791dd04f9f2c5742efbecddaa2cf670c49362c02770f917fa12fbe",
+    "displayName": "艇内立柱"
+  },
+  {
+    "name": "furni_Airship_telescope_01",
+    "file": "models/furni_Airship_telescope_01_32c5ddf1.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "sha256": "348916a1fcbec5588430d713d0d8aeed8b0fbce0f15ce674fe84861d52708d23",
+    "displayName": "双筒望远镜"
+  },
+  {
+    "name": "furni_BSsafehouse_cabinet_01",
+    "file": "models/furni_BSsafehouse_cabinet_01_1f2f4171.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "91571d17e614e5db8d8285b0ee7f0a1d97a5b7a9f3a4429a2930da036328e653",
+    "displayName": "“办公用具”"
+  },
+  {
+    "name": "furni_BSsafehouse_ceilingLamp_01",
+    "file": "models/furni_BSsafehouse_ceilingLamp_01_8e10c66d.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "19e3dc7bbdd29a6a446fe1309212056f61ef243a6f35a1ebde1b861a419aa0a0",
+    "displayName": "吊顶维生设备"
+  },
+  {
+    "name": "furni_BSsafehouse_ceilingLamp_02",
+    "file": "models/furni_BSsafehouse_ceilingLamp_02_8af43057.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "ea46837c7d0f135ed10929e498070d530c06eb7b4b7655ca1dac5b902e6062fa",
+    "displayName": "防爆荧光灯"
+  },
+  {
+    "name": "furni_BSsafehouse_column_01",
+    "file": "models/furni_BSsafehouse_column_01_876491f1.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "78766f9b0065243e6b00c6c12e2a6dd2a9e98b9b58fece3c28b4a24518a45a27",
+    "displayName": "抗震支柱"
+  },
+  {
+    "name": "furni_BSsafehouse_floorlamp_01",
+    "file": "models/furni_BSsafehouse_floorlamp_01_4e7f9684.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "6885cccd6c5e1bd61397586f02bdca53f4066f6b0101d978a817de3d30e13810",
+    "displayName": "拼接立式灯具"
+  },
+  {
+    "name": "furni_BSsafehouse_pipeline_01",
+    "file": "models/furni_BSsafehouse_pipeline_01_4b63ebaf.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "63f36fd64b560bfbd8325223505281ef5bec842916f04abfe31138eaac487353",
+    "displayName": "管道移动灯具"
+  },
+  {
+    "name": "furni_BSsafehouse_wardrobe_01",
+    "file": "models/furni_BSsafehouse_wardrobe_01_56416c14.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "72364fd5324d9926c4ddb58871f24933b1fed37e59c0d9153ab2540dba77b444",
+    "displayName": "“私人空间”"
+  },
+  {
+    "name": "furni_BSsafehouse_whiteboard_01",
+    "file": "models/furni_BSsafehouse_whiteboard_01_0ecab266.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "463d0d962a956d1ed0fe1b32e8cf7f9d8fd3a54337290bb3becd8a92d7dca628",
+    "displayName": "“必要准备”"
+  },
+  {
+    "name": "furni_BSsafehouse_workbench_01",
+    "file": "models/furni_BSsafehouse_workbench_01_14f0738c.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "sha256": "ae818c69cf9fec4eb52203af0bd7c415108558d39ad238f871c84aa3de5cb820",
+    "displayName": "装配工作台"
+  },
+  {
+    "name": "furni_elite_board_01",
+    "file": "models/furni_elite_board_01_18b923e3.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "9255e1a43df096110618f421ddd7ee1a9a43e55ca84a20a261283397ac8c54a8",
+    "displayName": "工作间黑板"
+  },
+  {
+    "name": "furni_elite_cabinet_01",
+    "file": "models/furni_elite_cabinet_01_7a30effe.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "f141fac809df382146d0a9f39e92f89aefbef9735d2b45057ed660f49246e6cd",
+    "displayName": "物资箱"
+  },
+  {
+    "name": "furni_elite_ceiling_01",
+    "file": "models/furni_elite_ceiling_01_a2c3222f.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "5ad1bc7cc4134e76e10237f4d482e0fe619dc58a5f016e313e116533adfa646e",
+    "displayName": "泛光吊顶"
+  },
+  {
+    "name": "furni_elite_desk_01",
+    "file": "models/furni_elite_desk_01_1f1d816d.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "688cd91e22dc0a88387446752d3e07bd7de2909d5c5cc663108913a0e29f2f82",
+    "displayName": "工作台"
+  },
+  {
+    "name": "furni_elite_roboticArm_01",
+    "file": "models/furni_elite_roboticArm_01_692c6ba8.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "0c9598dd6cd2df6af2e8880429bd35efe5700ae07c0e8df01b15906c0869553d",
+    "displayName": "机械臂"
+  },
+  {
+    "name": "furni_elite_sawingMachine_01",
+    "file": "models/furni_elite_sawingMachine_01_38c63dfb.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "0bd5c3f6af9ddde7263faf6ef2c0d08b13c6fac2d2b609d5feccd5bf75b6059a",
+    "displayName": "工业切割台"
+  },
+  {
+    "name": "furni_elite_shadingBoard_01",
+    "file": "models/furni_elite_shadingBoard_01_caeeff36.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "96de68d7950002ff3ba522195441f34489b0cb111aec97815bb547710bc63df6",
+    "displayName": "透明隔板"
+  },
+  {
+    "name": "furni_elite_suspensionCrane_01",
+    "file": "models/furni_elite_suspensionCrane_01_9e8e1555.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "69721551386c61bf4a4eb2a3ac71bb5270f43e0b72b4a2468b7267a6ed95db23",
+    "displayName": "双梁式起重机"
+  },
+  {
+    "name": "furni_elite_weaponCabinet_01",
+    "file": "models/furni_elite_weaponCabinet_01_82b8b82f.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "sha256": "70038787a233a24524c5bd8e0b368831cb01d787e5b285091c5860fd495b0ec3",
+    "displayName": "武器收纳柜"
+  },
+  {
+    "name": "furni_observation_ceilingLight_01",
+    "file": "models/furni_observation_ceilingLight_01_6a5d89e8.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "sha256": "39c23b8f60d41ec3ba87ce80489b92c0802714cbfc770d9135a78eea013d9fb9",
+    "displayName": "改装吊灯"
+  },
+  {
+    "name": "furni_observation_machine1_01",
+    "file": "models/furni_observation_machine1_01_a31fa31b.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "sha256": "c56ed4ca773eae1fa7fb345a378734bc9cce8d2e86b63373b8b17a375ebc005e",
+    "displayName": "简易气象观测架"
+  },
+  {
+    "name": "furni_observation_machine2_01",
+    "file": "models/furni_observation_machine2_01_55fcc5bf.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "sha256": "472e7428bc01364e71b1f9011777492a79385692b6f50ed8592b96d77e6dbdef",
+    "displayName": "地质样品采集器"
+  },
+  {
+    "name": "furni_observation_screen_01",
+    "file": "models/furni_observation_screen_01_035422fe.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "sha256": "6154b7d510f477f3b2b8798a0597ae7431cffbcb6b3e5f10adaeb9a0e736819b",
+    "displayName": "环境监测显示屏"
+  },
+  {
+    "name": "furni_observation_searchLight_01",
+    "file": "models/furni_observation_searchLight_01_104a0919.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "sha256": "1fb5b5a30ae930eb6188f1cda4f21a192849ac8ffe42126129e6f046852ad855",
+    "displayName": "户外强光探照灯"
+  },
+  {
+    "name": "furni_observation_transmitter_01",
+    "file": "models/furni_observation_transmitter_01_5e2cafcb.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "sha256": "8b89a871d4844b88a68cdbe32fe91070f7ad4ad691b2f97afb8389e292a20193",
+    "displayName": "小型雷达天线"
+  },
+  {
+    "name": "furni_shuttle_bench_01",
+    "file": "models/furni_shuttle_bench_01_936ff49f.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "d2dad7e1fae4cd9738db6108079da3bcdc5bf076f01001694a96e8686426db9a",
+    "displayName": "不太受欢迎的长椅"
+  },
+  {
+    "name": "furni_shuttle_board_01",
+    "file": "models/furni_shuttle_board_01_47c7916c.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "c64a7ebf7fa63ea833979c8a4f8c723c38a261da16cb557d1e711473a2ab2753",
+    "displayName": "“上哪儿去？”"
+  },
+  {
+    "name": "furni_shuttle_chandelier_01",
+    "file": "models/furni_shuttle_chandelier_01_da581366.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "fdc455ec801cf258152b0a4d52251977e192b86ca52dcb0b22b2c0fa7f404275",
+    "displayName": "发光晾衣架"
+  },
+  {
+    "name": "furni_shuttle_console_01",
+    "file": "models/furni_shuttle_console_01_192405d9.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "268eb8148264b183242acd2c9ab41da1e65dccf83d04d16c3a9bf3f56b2e88b9",
+    "displayName": "非常简单控制台"
+  },
+  {
+    "name": "furni_shuttle_container_01",
+    "file": "models/furni_shuttle_container_01_558a385a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "bc5071b3c90ca440bf66433244f610567311d50150f22425560d3b724f248398",
+    "displayName": "固源岩“铲铲乐”"
+  },
+  {
+    "name": "furni_shuttle_dashboard_01",
+    "file": "models/furni_shuttle_dashboard_01_84d2260f.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "e90995f595006f2fe4d81504b5f776058fa0ff2850a01b97fbc44b1b3f7d4d56",
+    "displayName": "外行人仪表柜"
+  },
+  {
+    "name": "furni_shuttle_frame_01",
+    "file": "models/furni_shuttle_frame_01_8118ccd1.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "d05d48dfe84252b586b1ca2aab5319dae407967cb366de4a9d953cd40346eb09",
+    "displayName": "撞脑袋门框"
+  },
+  {
+    "name": "furni_shuttle_metercabinet_01",
+    "file": "models/furni_shuttle_metercabinet_01_43d0ff2a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "3b61abee1b74f8c261a6b85739e3b76599578c727b77328816d2c6be987a11c6",
+    "displayName": "很危险电源柜"
+  },
+  {
+    "name": "furni_shuttle_ringstand_01",
+    "file": "models/furni_shuttle_ringstand_01_77786cfb.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "b9ec0d277e26c9354d935afb8dbf73a5bcbbb7aacf70f2afe92e4f3f28c906a7",
+    "displayName": "能挂人的吊环架"
+  },
+  {
+    "name": "furni_shuttle_tire_01",
+    "file": "models/furni_shuttle_tire_01_4f4ef9bd.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "sha256": "ca4087e0d589f465f9172b6d1b252adf99e16461517e52324fec197eda20c7e5",
+    "displayName": "被锁住的独轮车"
+  },
+  {
+    "name": "furni_trainStation_bench_01",
+    "file": "models/furni_trainStation_bench_01_77c713e7.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "93706c410382ac5296f20456db0efea1daac33c48dc7fb1c2d70397aa60f6ffa",
+    "displayName": "站台长椅"
+  },
+  {
+    "name": "furni_trainStation_boxshelf_01",
+    "file": "models/furni_trainStation_boxshelf_01_c8de2166.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "2c229da1531134c3d2185edac6d893f3487dd6c1f1177ba6a8bd21b4fc97dfbd",
+    "displayName": "古典行李车"
+  },
+  {
+    "name": "furni_trainStation_brand_01",
+    "file": "models/furni_trainStation_brand_01_26060988.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "55d72aff6d7c89be978038090e77ee5e596d75916dd55366b074aa6d2463148e",
+    "displayName": "站台时刻表"
+  },
+  {
+    "name": "furni_trainStation_cart_01",
+    "file": "models/furni_trainStation_cart_01_b68a7bf4.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "fce3042c0d2d297299b17160dbc53f888500c3bb7bc676383733c5f6605b88d2",
+    "displayName": "被铭记的手推车"
+  },
+  {
+    "name": "furni_trainStation_chandelier_01",
+    "file": "models/furni_trainStation_chandelier_01_c978896e.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "b711205755a77f255bde15594989ee80505912390c7b348930307b18d68cea9d",
+    "displayName": "滑轮组吊灯"
+  },
+  {
+    "name": "furni_trainStation_clock_01",
+    "file": "models/furni_trainStation_clock_01_6eb38ea2.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "864a187fb8432e6124c71b8f69d8fcb4c854d62a43694668c4b5d4d6a2e2d700",
+    "displayName": "站台时钟"
+  },
+  {
+    "name": "furni_trainStation_elevator_01",
+    "file": "models/furni_trainStation_elevator_01_f2e5baa0.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "5fce7cf23edf2d79ec60976d7e94d089aa2ec66772bef90fdf8401718486b207",
+    "displayName": "站台电梯"
+  },
+  {
+    "name": "furni_trainStation_hatBox_01",
+    "file": "models/furni_trainStation_hatBox_01_ffbbebf4.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "07f8bdcc3e60345d138404badc7a6f06f6f78c308a64e205a7239eead2cdcec6",
+    "displayName": "被铭记的手提箱"
+  },
+  {
+    "name": "furni_trainStation_ladder_01",
+    "file": "models/furni_trainStation_ladder_01_512346f7.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "7bd49c6bc7919a4be4530ed7da10ba0e21ec3397b30b572d00ac0e61d490a0f8",
+    "displayName": "故障检修梯"
+  },
+  {
+    "name": "furni_trainStation_Mailbox_01",
+    "file": "models/furni_trainStation_Mailbox_01_98ea26e2.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "58e46ced510657986b0999fc602150c932e5bc62976f701b38ccab1a3cb1646a",
+    "displayName": "站台邮筒"
+  },
+  {
+    "name": "furni_trainStation_pillar_01",
+    "file": "models/furni_trainStation_pillar_01_41c55481.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "d0a32ffd3fe23df734bff8ac6d258b9cb43190bd3e2574720b7ff90a4765f93c",
+    "displayName": "站台立柱"
+  },
+  {
+    "name": "furni_trainStation_scheduleDisplay_01",
+    "file": "models/furni_trainStation_scheduleDisplay_01_ec858978.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "53f4a5df712712262bae75b5e0a1dfe0d5c82d4dacb30d2aca8b80fca96cc65c",
+    "displayName": "“未来已近”"
+  },
+  {
+    "name": "furni_trainStation_steamEngine_01",
+    "file": "models/furni_trainStation_steamEngine_01_8d30cb08.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "268f3122b196b87f30860a3b86f8606fadc08f252a02348957f7bd643f4cf618",
+    "displayName": "古旧蒸汽机"
+  },
+  {
+    "name": "furni_trainStation_ticketOffice_01",
+    "file": "models/furni_trainStation_ticketOffice_01_6f1e7473.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "sha256": "a5a26221c965c99736c230e2ef28b812cfc28ad0d4e815bd238782e1122ef855",
+    "displayName": "移动售票亭"
+  }
+]

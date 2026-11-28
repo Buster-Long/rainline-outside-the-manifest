@@ -1,0 +1,37 @@
+[
+  {
+    "name": "furni_dormW_barrel_01",
+    "file": "models/furni_dormW_barrel_01_3677ea22.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_dormw.ab",
+    "sha256": "3c803e89fa248a81a83e088498e8eee44f4494c7e0cd3f76fea3916ae009aa3f",
+    "displayName": "大当量炸药原料"
+  },
+  {
+    "name": "furni_dropN001_generator_01",
+    "file": "models/furni_dropN001_generator_01_05650b5a.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_dropn001.ab",
+    "sha256": "d0f8a027d8cdaace191cfc036e3b955ba15099b1b6c64268f95f5f679c10f8e3",
+    "displayName": "绿色发电机"
+  },
+  {
+    "name": "furni_dropN001_generator_02",
+    "file": "models/furni_dropN001_generator_02_86e0cbe9.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_dropn001.ab",
+    "sha256": "2e0ae3ea9d793e5e125568466ce66dbd8e8c2dfb4aef28fccacdd8eeeab8e059",
+    "displayName": "橘色发电机"
+  },
+  {
+    "name": "furni_eastern_case_01",
+    "file": "models/furni_eastern_case_01_893e34b5.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_eastern.ab",
+    "sha256": "bd72c11beb93da49fc4b66403374faf7bde074aac3ea3bc48984cf542e4d1048",
+    "displayName": "置物木箱"
+  },
+  {
+    "name": "furni_warehouse_boxes_02",
+    "file": "models/furni_warehouse_boxes_02_1ad17022.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_warehouse.ab",
+    "sha256": "a1962b324f056890acc647d27c66f5436febd3397572d6426d52c8a039de02ee",
+    "displayName": "一个纸箱"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "operator": "char_002_amiya",
+    "name": "char_002_amiya_winter#1_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+    "sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+    "sda": "-7466132311295417818",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_002_amiya\\char_002_amiya_winter_1_SkeletonData_-7466132311295417818\\char_002_amiya_winter_1.skel",
+    "materials": [
+      {
+        "material": "char_002_amiya_winter#1_Material",
+        "pma": false
+      }
+    ]
+  },
+  {
+    "operator": "char_002_amiya",
+    "name": "char_002_amiya_test#1_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+    "sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+    "sda": "-3768672036521996334",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_002_amiya\\char_002_amiya_test_1_SkeletonData_-3768672036521996334\\char_002_amiya_test_1.skel",
+    "materials": [
+      {
+        "material": "char_002_amiya_test#1_Material",
+        "pma": false
+      }
+    ]
+  },
+  {
+    "operator": "char_002_amiya",
+    "name": "char_002_amiya_winter#1_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+    "sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+    "sda": "-1650774875410384862",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_002_amiya\\char_002_amiya_winter_1_SkeletonData_-1650774875410384862\\char_002_amiya_winter_1.skel",
+    "materials": [
+      {
+        "material": "char_002_amiya_winter#1_Material",
+        "pma": false
+      }
+    ]
+  },
+  {
+    "operator": "char_002_amiya",
+    "name": "char_002_amiya_test#1_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+    "sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+    "sda": "730729723596585764",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_002_amiya\\char_002_amiya_test_1_SkeletonData_730729723596585764\\char_002_amiya_test_1.skel",
+    "materials": [
+      {
+        "material": "char_002_amiya_test#1_Material",
+        "pma": false
+      }
+    ]
+  },
+  {
+    "operator": "char_002_amiya",
+    "name": "char_002_amiya_epoque#4_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+    "sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+    "sda": "921273273891260765",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_002_amiya\\char_002_amiya_epoque_4_SkeletonData_921273273891260765\\char_002_amiya_epoque_4.skel",
+    "materials": [
+      {
+        "material": "char_002_amiya_epoque#4_Material",
+        "pma": false
+      }
+    ]
+  },
+  {
+    "operator": "char_002_amiya",
+    "name": "char_002_amiya_epoque#4_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_002_amiya.ab",
+    "sha256": "05474b6ded89bd39e23d34180dfbcd5b769fd410073ada8f4d33e7203a1c4f49",
+    "sda": "7704376590679941779",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_002_amiya\\char_002_amiya_epoque_4_SkeletonData_7704376590679941779\\char_002_amiya_epoque_4.skel",
+    "materials": [
+      {
+        "material": "char_002_amiya_epoque#4_Material",
+        "pma": false
+      }
+    ]
+  },
+  {
+    "operator": "char_003_kalts",
+    "name": "char_003_kalts_boc#6_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_003_kalts.ab",
+    "sha256": "70257ae681650cfd40ee93748f0dfbe2f85446d695aaa40215c880f413f67a9c",
+    "sda": "-4529786614720244153",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_003_kalts\\char_003_kalts_boc_6_SkeletonData_-4529786614720244153\\char_003_kalts_boc_6.skel",
+    "materials": [
+      {
+        "material": "char_003_kalts_boc#6_Material",
+        "pma": true
+      }
+    ]
+  },
+  {
+    "operator": "char_003_kalts",
+    "name": "char_003_kalts_boc#6_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_003_kalts.ab",
+    "sha256": "70257ae681650cfd40ee93748f0dfbe2f85446d695aaa40215c880f413f67a9c",
+    "sda": "103602977349288658",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_003_kalts\\char_003_kalts_boc_6_SkeletonData_103602977349288658\\char_003_kalts_boc_6.skel",
+    "materials": [
+      {
+        "material": "char_003_kalts_boc#6_Material",
+        "pma": true
+      }
+    ]
+  },
+  {
+    "operator": "char_003_kalts",
+    "name": "char_003_kalts_sale#14_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_003_kalts.ab",
+    "sha256": "70257ae681650cfd40ee93748f0dfbe2f85446d695aaa40215c880f413f67a9c",
+    "sda": "2402413787634331025",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_003_kalts\\char_003_kalts_sale_14_SkeletonData_2402413787634331025\\char_003_kalts_sale_14.skel",
+    "materials": [
+      {
+        "material": "char_003_kalts_sale#14_Material",
+        "pma": true
+      }
+    ]
+  },
+  {
+    "operator": "char_003_kalts",
+    "name": "char_003_kalts_sale#14_SkeletonData",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\skinpack\\char_003_kalts.ab",
+    "sha256": "70257ae681650cfd40ee93748f0dfbe2f85446d695aaa40215c880f413f67a9c",
+    "sda": "3572906158845478697",
+    "skeleton": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\raw\\char_003_kalts\\char_003_kalts_sale_14_SkeletonData_3572906158845478697\\char_003_kalts_sale_14.skel",
+    "materials": [
+      {
+        "material": "char_003_kalts_sale#14_Material",
+        "pma": true
+      }
+    ]
+  }
+]

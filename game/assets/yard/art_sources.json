@@ -1,0 +1,22 @@
+{
+  "generator": "内置 image_gen，2026-11-28",
+  "medical_railcar": {
+    "file": "medical_railcar.png",
+    "prompt": "Transparent-background production game sprite. One entire rail-bound self-propelled medical transfer carriage, exactly in strict orthographic side elevation facing right, both steel bogies visible in profile. Shape a long low rectangle about 3.1:1 width to height, long flat walkable roof without tall protrusions. Stylized high quality hand-painted 2.5D industrial Hong Kong freight yard under storm-blue ambient light, Arknights anime game background prop art, cel shaded hard surfaces, steel slate undercarriage, weathered muted bone-white body with restrained dark teal longitudinal stripe, 3 warmly lit narrow windows with tiny dark silhouettes of sheltered passengers inside (within windows only), closed sliding double door, cab at right with lit amber headlamp, a subtle small graphic medical emblem. Tidy large tonal masses, crisp silhouette, understated clean flat light. Entire single vehicle centered, empty transparent padding all sides, no platform or tracks, no lettering, no ground or cast shadow, no perspective, not a steam engine, no wheels for roads. Seen at gameplay size 300x100.",
+    "processing": "裁切透明留边、等比缩图供引擎使用",
+    "generation_file": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a15f1a-a976-7f83-85b6-002c853f177d\\exec-4449b85e-2ad2-489d-a57d-7f3e01c9f740.png",
+    "generation_sha256": "2ca6e2052be0567cf1f9684b5a09f38da5663f72b860d6793bb83701a8a2997a"
+  },
+  "tidal_basin": {
+    "file": "tidal_basin.png",
+    "prompt": "Game environment matte painting extra-wide panoramic landscape 3:1 format for a side-scrolling industrial anime rescue game in a flooded freight yard at blue hour. Perfectly side-on orthographic side elevation; horizon along middle, horizontal architecture and waterline; distant blocky harbor masses through rain and silvery atmospheric fog. Left two-thirds largely open smoky blue-gray dusk sky over broad flat tidal basin with muted long reflections, on the right third a single memorable enormous weathered gantry crane, with a long suspended steel girder; a few distant sodium-lit warehouse windows at the waterline. Paint in mature moody Arknights-like 2D anime background production style, beautiful material values, large bold silhouettes. Palette mist blue, slate, charcoal and two muted amber highlights. Low contrast skyline, one landmark; lower third quiet dark water. Game layers and playable rail and foreground props added separately; no close buildings, no foreground objects, no tracks, no player, no platforms, no text, no UI, no busy greebles, no rain streak overlay, no graphic border, no isometric view. Atmosphere exudes scale and stillness just before the storm hits.",
+    "generation_file": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a15f1a-a976-7f83-85b6-002c853f177d\\exec-3886029a-7da3-4699-ade7-c5ee2a5096c8.png",
+    "generation_sha256": "9cfd227dada69a9bdab5f94ebb75024450dab2b2b5451276bffbc06cb751e462"
+  },
+  "passengers": {
+    "file": "passengers.png",
+    "prompt": "A small self-contained trio of characters as a single clean transparent-background sprite for a side scrolling Arknights-like 2.5D anime mobile game. Full bodies facing slightly left in side view, super-deformed chibi proportions large heads, feet all on the same baseline. Professional crisp muted hand-painted anime game art, cool rim light and one little warm lamp. A middle-aged rabbit-eared railway fitter with weathered grey work coat and orange knit scarf holds a small cream transit card in a clear plastic sleeve. A Rhodes Island field nurse with dark navy uniform and pale armband holds a clipboard and reaches to steady him. A small hooded passenger stands close behind them. Natural understated gestures, warmly observed. Three figures only, clustered like people waiting to board, clearly different silhouettes, no interface, no text, no panels, no border, no backdrop, no floor or cast shadow. Asset to be shown as a group 145px tall beside a medical transfer train at dusk, graphic readable values at that small size.",
+    "generation_file": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a15f1a-a976-7f83-85b6-002c853f177d\\exec-e9fe1159-e3fc-4c22-bac3-20470a6d75f2.png",
+    "generation_sha256": "1097dc779390e2ecfcc382205f3e8c8fec77c729e57183d4eb4d9d0f5199edc2"
+  }
+}

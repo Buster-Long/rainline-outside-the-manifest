@@ -1,0 +1,128 @@
+[
+  {
+    "name": "furni_shuttle_console_01",
+    "glb": "models/furni_shuttle_console_01_192405d9.glb",
+    "glb_sha256": "268eb8148264b183242acd2c9ab41da1e65dccf83d04d16c3a9bf3f56b2e88b9",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "4896ef3e53b6f3543fd65221da50999c8df0a62a3065bfd036d1642a43f68fcb",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_shuttle_metercabinet_01",
+    "glb": "models/furni_shuttle_metercabinet_01_43d0ff2a.glb",
+    "glb_sha256": "3b61abee1b74f8c261a6b85739e3b76599578c727b77328816d2c6be987a11c6",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_shuttle.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "e83ac6a44e888cf92b6e657f8f144f8e45d4c841dfa43a5a409437f4314fdfde",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_BSsafehouse_workbench_01",
+    "glb": "models/furni_BSsafehouse_workbench_01_14f0738c.glb",
+    "glb_sha256": "ae818c69cf9fec4eb52203af0bd7c415108558d39ad238f871c84aa3de5cb820",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_bssafehouse.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "3c1f212258aeb5278d470f8ce2c9169bf2146abc1d1eb041dd6083e2be160138",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_observation_screen_01",
+    "glb": "models/furni_observation_screen_01_035422fe.glb",
+    "glb_sha256": "6154b7d510f477f3b2b8798a0597ae7431cffbcb6b3e5f10adaeb9a0e736819b",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_observation.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "2074195e891b6d13222dfa54539ef246889a8d099fb6798e5c9e1a61a8a37471",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_Airship_controldesk_01",
+    "glb": "models/furni_Airship_controldesk_01_ce9cdb0b.glb",
+    "glb_sha256": "9b0873d82f784c54b80de4bc3b7a1d819d7ea4de43cddc0b2bcd77c2a0c4f682",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "ca92d0b3c28b67c39833b78db0dfb1ecd310b61c02492de18fc1ae6eb1c39298",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_Airship_faxmachine_01",
+    "glb": "models/furni_Airship_faxmachine_01_686f686c.glb",
+    "glb_sha256": "8abce71110cc2bf7e434197e7d2b50a71a7f6f096f9772cc0591b4963392243f",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_airship.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "f67ca23fb345906b0a6cf381631097efe785ea11f78f0bb0e469326db62f0be2",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_elite_weaponCabinet_01",
+    "glb": "models/furni_elite_weaponCabinet_01_82b8b82f.glb",
+    "glb_sha256": "70038787a233a24524c5bd8e0b368831cb01d787e5b285091c5860fd495b0ec3",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_elite.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "6c8e0b347de272155442ec3ef330c49a8083a98c45b3951ae580b656405a79af",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_trainStation_scheduleDisplay_01",
+    "glb": "models/furni_trainStation_scheduleDisplay_01_ec858978.glb",
+    "glb_sha256": "53f4a5df712712262bae75b5e0a1dfe0d5c82d4dacb30d2aca8b80fca96cc65c",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_trainstation.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "526964bf9367225c210bb57ebce0e8ebb40eb10042513c7fefde170260d652bc",
+    "date": "2026-10-26"
+  },
+  {
+    "name": "furni_dropN001_generator_02",
+    "glb": "models/furni_dropN001_generator_02_86e0cbe9.glb",
+    "glb_sha256": "2e0ae3ea9d793e5e125568466ce66dbd8e8c2dfb4aef28fccacdd8eeeab8e059",
+    "original_bundle": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_dropn001.ab",
+    "render_camera": [
+      0.05333,
+      0.03,
+      -1
+    ],
+    "render": "Orthographic 1024, shallow negative-Z view, original materials, alpha crop",
+    "png_sha256": "dc553979b8ed8a0def5a6918a6585b321d7a3da2d651ce484e392c11a58b2ad4",
+    "date": "2026-10-26"
+  }
+]

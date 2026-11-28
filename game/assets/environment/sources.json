@@ -1,0 +1,102 @@
+[
+  {
+    "asset": "platform_left",
+    "source": "work\\free_scifi_platform\\png\\Tiles\\Tile (12).png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "e259c84adbe6bc818ec3f55b8cbc5b61eead632409946cc64a0de847933af779"
+  },
+  {
+    "asset": "platform_middle",
+    "source": "work\\free_scifi_platform\\png\\Tiles\\Tile (13).png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "10fe1d7de57cc810bc31a067c9e4a57307ecca5aa1fd3120b23885ea52a62dc3"
+  },
+  {
+    "asset": "platform_right",
+    "source": "work\\free_scifi_platform\\png\\Tiles\\Tile (14).png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "29c606f9d7f65b79a78e5ce45f4f2ec8ceed206e444ccee0b9774f7a2686925e"
+  },
+  {
+    "asset": "bulkhead",
+    "source": "work\\free_scifi_platform\\png\\Tiles\\BGTile (5).png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "07ad70103736089f0b445bf2fb7e4baf94e4cd10d2c83d22c2e8f168277e12f7"
+  },
+  {
+    "asset": "gate_closed",
+    "source": "work\\free_scifi_platform\\png\\Objects\\DoorLocked.png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "9efbb30b0322bf4def93094e42cef812204821a6b328cd17f5de1a179a069bb7"
+  },
+  {
+    "asset": "gate_open",
+    "source": "work\\free_scifi_platform\\png\\Objects\\DoorOpen.png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "0257c99ba2725f6c24fbde46e5fb56a8a74622afc0660c03c8aa24d94b973bbc"
+  },
+  {
+    "asset": "control_on",
+    "source": "work\\free_scifi_platform\\png\\Objects\\Switch (1).png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "2f96739fc99f5f2444e470dec67feb659dbc0b13246124e3f322f2dbe6980c9f"
+  },
+  {
+    "asset": "control_off",
+    "source": "work\\free_scifi_platform\\png\\Objects\\Switch (2).png",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "source_sha256": "2b1942f078dc7126d26e0c86ec4050f18c4bf7aeacf38e7d490f496e5c8e0f30"
+  },
+  {
+    "asset": "suspended_load + crane_track",
+    "source": "outputs\\Rainline\\game\\assets\\props_full\\furni_elite_suspensionCrane_01.png",
+    "crop_load": [
+      75,
+      175,
+      800,
+      529
+    ],
+    "crop_track": [
+      0,
+      0,
+      875,
+      115
+    ],
+    "rights": "Arknights original artwork"
+  },
+  {
+    "asset": "pickup_heal",
+    "source": "work\\free_scifi_platform\\png\\Objects\\Box.png",
+    "author": "pzUH / GameArt2D",
+    "license": "CC0",
+    "page": "https://opengameart.org/content/free-sci-fi-platformer-game-tileset",
+    "sha256": "d5d2279c5d9d17a2ea6b5c9fa82f051787767229b49cffafc6a840387df82c11"
+  },
+  {
+    "asset": "pickup_record",
+    "source": "props_full/furni_gangster_file_01.png",
+    "render": "work/tools/render_pickup04_top.cjs",
+    "camera": [
+      0.55,
+      5,
+      5
+    ],
+    "rights": "Arknights original artwork"
+  }
+]

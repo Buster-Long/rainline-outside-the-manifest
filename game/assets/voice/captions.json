@@ -1,0 +1,287 @@
+{
+  "amiya": {
+    "19": {
+      "text": "行动开始！",
+      "title": "行动出发",
+      "place": "BATTLE_START"
+    },
+    "21": {
+      "text": "是。",
+      "title": "选中干员1",
+      "place": "BATTLE_SELECT"
+    },
+    "22": {
+      "text": "博士，我在这里。",
+      "title": "选中干员2",
+      "place": "BATTLE_SELECT"
+    },
+    "23": {
+      "text": "我知道了！",
+      "title": "部署1",
+      "place": "BATTLE_PLACE"
+    },
+    "24": {
+      "text": "了解。",
+      "title": "部署2",
+      "place": "BATTLE_PLACE"
+    },
+    "25": {
+      "text": "我知道你在想什么。",
+      "title": "作战中1",
+      "place": "BATTLE_SKILL_1"
+    },
+    "26": {
+      "text": "大家可都相信着我！",
+      "title": "作战中2",
+      "place": "BATTLE_SKILL_2"
+    },
+    "27": {
+      "text": "你们在害怕我？",
+      "title": "作战中3",
+      "place": "BATTLE_SKILL_3"
+    },
+    "28": {
+      "text": "这个声音在……哭？",
+      "title": "作战中4",
+      "place": "BATTLE_SKILL_4"
+    },
+    "30": {
+      "text": "即使是完美的胜利，大家也要保持警惕，不要太过放松哦！",
+      "title": "3星结束行动",
+      "place": "THREE_STAR"
+    },
+    "32": {
+      "text": "我没事的……大家，请振作起来！",
+      "title": "行动失败",
+      "place": "LOSE"
+    }
+  },
+  "kaltsit": {
+    "19": {
+      "text": "走了。",
+      "title": "行动出发",
+      "place": "BATTLE_START"
+    },
+    "21": {
+      "text": "情况如何？",
+      "title": "选中干员1",
+      "place": "BATTLE_SELECT"
+    },
+    "22": {
+      "text": "计算好你的布防配置。",
+      "title": "选中干员2",
+      "place": "BATTLE_SELECT"
+    },
+    "23": {
+      "text": "到达指定位置了。",
+      "title": "部署1",
+      "place": "BATTLE_PLACE"
+    },
+    "24": {
+      "text": "Mon3tr，跟着我。",
+      "title": "部署2",
+      "place": "BATTLE_PLACE"
+    },
+    "25": {
+      "text": "Mon3tr。",
+      "title": "作战中1",
+      "place": "BATTLE_SKILL_1"
+    },
+    "26": {
+      "text": "执行你的任务。",
+      "title": "作战中2",
+      "place": "BATTLE_SKILL_2"
+    },
+    "27": {
+      "text": "醒过来。",
+      "title": "作战中3",
+      "place": "BATTLE_SKILL_3"
+    },
+    "28": {
+      "text": "怎么？",
+      "title": "作战中4",
+      "place": "BATTLE_SKILL_4"
+    },
+    "30": {
+      "text": "Mon3tr，采集好我需要的组织样本。",
+      "title": "3星结束行动",
+      "place": "THREE_STAR"
+    },
+    "32": {
+      "text": "保全撤退路线，准备手术！",
+      "title": "行动失败",
+      "place": "LOSE"
+    }
+  },
+  "texas": {
+    "19": {
+      "text": "不需要闹出太大动静。",
+      "title": "行动出发",
+      "place": "BATTLE_START"
+    },
+    "21": {
+      "text": "准备进入预定位置。",
+      "title": "选中干员1",
+      "place": "BATTLE_SELECT"
+    },
+    "22": {
+      "text": "行动越快，痛苦越少。",
+      "title": "选中干员2",
+      "place": "BATTLE_SELECT"
+    },
+    "23": {
+      "text": "有什么问题需要解决？",
+      "title": "部署1",
+      "place": "BATTLE_PLACE"
+    },
+    "24": {
+      "text": "我看到他了，马上就好。",
+      "title": "部署2",
+      "place": "BATTLE_PLACE"
+    },
+    "25": {
+      "text": "很不幸，你遇到我了。",
+      "title": "作战中1",
+      "place": "BATTLE_SKILL_1"
+    },
+    "26": {
+      "text": "这里什么都没有发生。",
+      "title": "作战中2",
+      "place": "BATTLE_SKILL_2"
+    },
+    "27": {
+      "text": "遗言转述？我不受理。",
+      "title": "作战中3",
+      "place": "BATTLE_SKILL_3"
+    },
+    "28": {
+      "text": "这样能让你安静下来。",
+      "title": "作战中4",
+      "place": "BATTLE_SKILL_4"
+    },
+    "30": {
+      "text": "没有伴随爆炸与欢呼的战斗，稍微有点不适应。回去吧，喝一杯就免了。",
+      "title": "3星结束行动",
+      "place": "THREE_STAR"
+    },
+    "32": {
+      "text": "我还能再干掉几个，你先撤离。",
+      "title": "行动失败",
+      "place": "LOSE"
+    }
+  },
+  "mizuki": {
+    "19": {
+      "text": "本次作战的部署计划和隐秘任务……嗯，确认无误。",
+      "title": "行动出发",
+      "place": "BATTLE_START"
+    },
+    "21": {
+      "text": "博士的指示就是我的道标。",
+      "title": "选中干员1",
+      "place": "BATTLE_SELECT"
+    },
+    "22": {
+      "text": "随时都可以上哦。",
+      "title": "选中干员2",
+      "place": "BATTLE_SELECT"
+    },
+    "23": {
+      "text": "博士总能帮我找到自己的位置呢。",
+      "title": "部署1",
+      "place": "BATTLE_PLACE"
+    },
+    "24": {
+      "text": "放心大胆地布置战术吧。",
+      "title": "部署2",
+      "place": "BATTLE_PLACE"
+    },
+    "25": {
+      "text": "小菜一碟。",
+      "title": "作战中1",
+      "place": "BATTLE_SKILL_1"
+    },
+    "26": {
+      "text": "多谢款待。",
+      "title": "作战中2",
+      "place": "BATTLE_SKILL_2"
+    },
+    "27": {
+      "text": "你什么时候产生了这些附肢只是幻象的错觉？",
+      "title": "作战中3",
+      "place": "BATTLE_SKILL_3"
+    },
+    "28": {
+      "text": "总得有人，也总会有人来处理掉恶徒呢。",
+      "title": "作战中4",
+      "place": "BATTLE_SKILL_4"
+    },
+    "30": {
+      "text": "这下坏人的数量又减少了呢，都是多亏了博士！",
+      "title": "3星结束行动",
+      "place": "THREE_STAR"
+    },
+    "32": {
+      "text": "如果是要掩护大家撤离的话我还有办法……不，光是救人的话是不够的，只有在这里把坏人全都……",
+      "title": "行动失败",
+      "place": "LOSE"
+    }
+  },
+  "exusiai": {
+    "19": {
+      "text": "出发！让我们像风暴一样碾过去！",
+      "title": "行动出发",
+      "place": "BATTLE_START"
+    },
+    "21": {
+      "text": "好！",
+      "title": "选中干员1",
+      "place": "BATTLE_SELECT"
+    },
+    "22": {
+      "text": "轮到我出场了吗？",
+      "title": "选中干员2",
+      "place": "BATTLE_SELECT"
+    },
+    "23": {
+      "text": "跟我来！",
+      "title": "部署1",
+      "place": "BATTLE_PLACE"
+    },
+    "24": {
+      "text": "让我来制造点混乱。",
+      "title": "部署2",
+      "place": "BATTLE_PLACE"
+    },
+    "25": {
+      "text": "天意！",
+      "title": "作战中1",
+      "place": "BATTLE_SKILL_1"
+    },
+    "26": {
+      "text": "摇滚！",
+      "title": "作战中2",
+      "place": "BATTLE_SKILL_2"
+    },
+    "27": {
+      "text": "弹幕！",
+      "title": "作战中3",
+      "place": "BATTLE_SKILL_3"
+    },
+    "28": {
+      "text": "苹果派！",
+      "title": "作战中4",
+      "place": "BATTLE_SKILL_4"
+    },
+    "30": {
+      "text": "愿我的弹雨能熄灭你们的苦痛。",
+      "title": "3星结束行动",
+      "place": "THREE_STAR"
+    },
+    "32": {
+      "text": "铳有卡壳的时候，人生也是如此，别介意别介意~",
+      "title": "行动失败",
+      "place": "LOSE"
+    }
+  }
+}

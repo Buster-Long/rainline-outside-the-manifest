@@ -1,0 +1,19 @@
+# Godot's derived data and local runtime
+/game/.godot/
+/build/*.exe
+/build/*.pck
+/build/Windows/*.exe
+
+# Local acceptance material and design notes
+/evidence/
+/build/delivery_manifest.json
+/docs/*
+!/docs/05_素材来源与许可.md
+!/docs/FONT-OFL.txt
+!/docs/FONT-Rajdhani-OFL.txt
+!/docs/GODOT-LICENSE.txt
+!/docs/GODOT-COPYRIGHT.txt
+
+*.log
+*.lnk
+Thumbs.db

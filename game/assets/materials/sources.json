@@ -1,0 +1,660 @@
+[
+  {
+    "surface": "furni_airship_floor_01",
+    "texture": "textures/TX_Airship_floor_01_5c9e278ab283.png",
+    "material": {
+      "identity": "CAB-9490de55844990d6e5bee3af52546313:3626533732405478075",
+      "name": "furni_Airship_floor_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_OutlineVerticalFactor": 1.7777800559997559,
+        "_OutlineWidth": 0.009999999776482582,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "_OutlineColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_Airship_floor_01_5c9e278ab283.png",
+          "identity": "CAB-9490de55844990d6e5bee3af52546313:5035226879662142123",
+          "name": "TX_Airship_floor_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "8043e153be2d863b8326d9645bd578c36ac4f75733e74037d61b349cd6cb322c",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_airship_wallpaper_01",
+    "texture": "textures/TX_Airship_room_01_52e30d5f15da.png",
+    "material": {
+      "identity": "CAB-bb98e7cb7645966502c3215e3a8b433e:-5072182953581506180",
+      "name": "furni_Airship_wallpaper_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_OutlineVerticalFactor": 1.7777800559997559,
+        "_OutlineWidth": 0.009999999776482582,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "_OutlineColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_Airship_room_01_52e30d5f15da.png",
+          "identity": "CAB-bb98e7cb7645966502c3215e3a8b433e:8989754305300918685",
+          "name": "TX_Airship_room_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "59474b06f8704370e096604fdfc7a91c76b16d2f4cd185c7d2a577a6294d5cbb",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_bssafehouse_floor_01",
+    "texture": "textures/TX_BSsafehouse_floor_01_ed3d4e634a4b.png",
+    "material": {
+      "identity": "CAB-012c3106d21642c15043782ad3fefe6e:8113134359084418500",
+      "name": "furni_BSsafehouse_floor_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_OutlineVerticalFactor": 1.7777800559997559,
+        "_OutlineWidth": 0.009999999776482582,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "_OutlineColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_BSsafehouse_floor_01_ed3d4e634a4b.png",
+          "identity": "CAB-012c3106d21642c15043782ad3fefe6e:5041631426677644373",
+          "name": "TX_BSsafehouse_floor_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "433449e3cf49ccd19eeb4db7c3536952d647714c30e2ed0d607933b9cbc16c0e",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_bssafehouse_wallpaper_01",
+    "texture": "textures/TX_BSsafehouse_room_01_ee7d1da4535b.png",
+    "material": {
+      "identity": "CAB-d3d7bad02c87e3087a9ccf16ae623df0:-5748218506954005876",
+      "name": "furni_BSsafehouse_wallpaper_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_OutlineVerticalFactor": 1.7777800559997559,
+        "_OutlineWidth": 0.009999999776482582,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "_OutlineColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_BSsafehouse_room_01_ee7d1da4535b.png",
+          "identity": "CAB-d3d7bad02c87e3087a9ccf16ae623df0:8625006544186219218",
+          "name": "TX_BSsafehouse_room_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "c12037ba2054b018fb8bd2d84ef9a2d6540d57df244b54e310d9cd6cb55e3f0f",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_elite_floor_01",
+    "texture": "textures/TX_elite_floor_01_8429b98cf240.png",
+    "material": {
+      "identity": "CAB-23964e0d9d33a39a583fab41bfee8449:-8072528590464976463",
+      "name": "furni_elite_floor_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_elite_floor_01_8429b98cf240.png",
+          "identity": "CAB-23964e0d9d33a39a583fab41bfee8449:-4083090633475721835",
+          "name": "TX_elite_floor_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "03f27e09b85dbd3ec5119770e5cac0ad3201d0bf5cd741064d4d2277bc9f52f3",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_elite_wallpaper_01",
+    "texture": "textures/TX_elite_room_01_3886f5d9c420.png",
+    "material": {
+      "identity": "CAB-3d0b4f643aad99123a6370f9a1af07fd:3709840887835385710",
+      "name": "furni_elite_wallpaper_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_elite_room_01_3886f5d9c420.png",
+          "identity": "CAB-3d0b4f643aad99123a6370f9a1af07fd:-7925393285890012966",
+          "name": "TX_elite_room_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "d12ca5ef3543b963b72da2c5772b8bcb38802a853b62a84d07e3e298b3eb7eb7",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_trainstation_wallpaper_01",
+    "texture": "textures/TX_trainStation_room_01_d07cc9221446.png",
+    "material": {
+      "identity": "CAB-a193812fed04c13ce00be4444a3875d4:154697042752972209",
+      "name": "furni_trainStation_wallpaper_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_OutlineVerticalFactor": 1.7777800559997559,
+        "_OutlineWidth": 0.009999999776482582,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "_OutlineColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_trainStation_room_01_d07cc9221446.png",
+          "identity": "CAB-a193812fed04c13ce00be4444a3875d4:2514663196723681502",
+          "name": "TX_trainStation_room_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "3b32f002069512f7b23081a12fc011315cd2539e77cbf91281ccb7660bb937dc",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_trainstation_floor_01",
+    "texture": "textures/TX_trainStation_floor_01_31785cca0a46.png",
+    "material": {
+      "identity": "CAB-7f6541f2668512a774bed698b341179f:-1090691814972723506",
+      "name": "furni_trainStation_floor_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_OutlineVerticalFactor": 1.7777800559997559,
+        "_OutlineWidth": 0.009999999776482582,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "_OutlineColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_trainStation_floor_01_31785cca0a46.png",
+          "identity": "CAB-7f6541f2668512a774bed698b341179f:9055319708639585030",
+          "name": "TX_trainStation_floor_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "e7f63cb74cb3b1fd824dca5bb51f621d1b26a8c727f03c57355a89f72664185c",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_warehouse_floor_01",
+    "texture": "textures/TX_warehouse_floor_01_8e3da56b30ce.png",
+    "material": {
+      "identity": "CAB-e03181f56cb37fb587c77698b92cc42c:-3512416531262166036",
+      "name": "furni_warehouse_floor_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_warehouse_floor_01_8e3da56b30ce.png",
+          "identity": "CAB-e03181f56cb37fb587c77698b92cc42c:-8053959753238380094",
+          "name": "TX_warehouse_floor_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "239173acd354fc48462cc927791da45957376a1b83bdca46011e99bdb78be3f5",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  },
+  {
+    "surface": "furni_warehouse_wallpaper_01",
+    "texture": "textures/TX_warehouse_room_01_ad0b3aba5445.png",
+    "material": {
+      "identity": "CAB-c9b46a1b823b37de21b20af245858951:-4661226871367660484",
+      "name": "furni_warehouse_wallpaper_01",
+      "floats": {
+        "_BumpScale": 1.0,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1.0,
+        "_DstBlend": 0.0,
+        "_GlossMapScale": 1.0,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1.0,
+        "_Metallic": 0.0,
+        "_Mode": 0.0,
+        "_OcclusionStrength": 1.0,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0.0,
+        "_SpecularHighlights": 1.0,
+        "_SrcBlend": 1.0,
+        "_UVSec": 0.0,
+        "_ZWrite": 1.0
+      },
+      "colors": {
+        "_Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "_EmissionColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "textures": {
+        "_MainTex": {
+          "file": "textures/TX_warehouse_room_01_ad0b3aba5445.png",
+          "identity": "CAB-c9b46a1b823b37de21b20af245858951:5148492676502436911",
+          "name": "TX_warehouse_room_01",
+          "size": [
+            1024,
+            1024
+          ],
+          "sha256": "8328e5262cf4055d52bf849738ab836a9665f98b8f32671b0c1a7ab28fe795af",
+          "scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      "shader": "Torappu/Unlit/Texture"
+    }
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "name": "interlock_start",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\interlock_start_-5866245055305556335.png",
+    "size": [
+      170,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-5866245055305556335",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "common_4star",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\common_4star_-5634514491394692466.png",
+    "size": [
+      213,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-5634514491394692466",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "tough_btn",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\tough_btn_-5632366515295878959.png",
+    "size": [
+      217,
+      320
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-5632366515295878959",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "common_start",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\common_start_-3836634184911081283.png",
+    "size": [
+      217,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-3836634184911081283",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "high_difficulty",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\high_difficulty_-3112421613335919870.png",
+    "size": [
+      200,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-3112421613335919870",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "common_customPredefine",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\common_customPredefine_-2201562189427123936.png",
+    "size": [
+      217,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-2201562189427123936",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "bossrush_normal_start",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\bossrush_normal_start_-448224263736082624.png",
+    "size": [
+      192,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "-448224263736082624",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "common_training",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\common_training_3914296202110764680.png",
+    "size": [
+      203,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "3914296202110764680",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "common_4starPredefine",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\common_4starPredefine_5311632259987691166.png",
+    "size": [
+      215,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "5311632259987691166",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "bossrush_hard_start",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\bossrush_hard_start_6426578806316240851.png",
+    "size": [
+      192,
+      322
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_start_battle_button_h1_0.ab",
+    "pathId": "6426578806316240851",
+    "sha256": "04742a0694cb91dc0913c73b5d5fd8d9938fe15208d836bfcb0f4951c3f8fbd5"
+  },
+  {
+    "name": "new_progress",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\new_progress_-634131696222452524.png",
+    "size": [
+      106,
+      106
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_home_check_in_progress_gp_img_h1_0.ab",
+    "pathId": "-634131696222452524",
+    "sha256": "98c61f5a3e24e72d4696dc97a2ea692d7666fdb2e1f6be11d2753c58d27bf2db"
+  },
+  {
+    "name": "return_progress",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\return_progress_1732187945054704314.png",
+    "size": [
+      106,
+      104
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_home_check_in_progress_gp_img_h1_0.ab",
+    "pathId": "1732187945054704314",
+    "sha256": "98c61f5a3e24e72d4696dc97a2ea692d7666fdb2e1f6be11d2753c58d27bf2db"
+  },
+  {
+    "name": "main_8",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_8_-8265957737980956574.png",
+    "size": [
+      498,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-8265957737980956574",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_11",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_11_-7879788971993184020.png",
+    "size": [
+      500,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-7879788971993184020",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_10",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_10_-7776930118702062771.png",
+    "size": [
+      498,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-7776930118702062771",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_12",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_12_-6905004760772453331.png",
+    "size": [
+      500,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-6905004760772453331",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_1",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_1_-6004192447445348576.png",
+    "size": [
+      497,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-6004192447445348576",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_16",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_16_-5727199485104633772.png",
+    "size": [
+      500,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-5727199485104633772",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_4",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_4_-4320038293424190479.png",
+    "size": [
+      504,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-4320038293424190479",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "all_clear",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\all_clear_-4047839834020936850.png",
+    "size": [
+      477,
+      486
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-4047839834020936850",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_6",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_6_-3038260372781805426.png",
+    "size": [
+      497,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-3038260372781805426",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_15",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_15_-2803553119261075431.png",
+    "size": [
+      500,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-2803553119261075431",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_9",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_9_-1263842533259498746.png",
+    "size": [
+      498,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-1263842533259498746",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_17",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_17_-737010976363910434.png",
+    "size": [
+      502,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "-737010976363910434",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_3",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_3_1272126677453747966.png",
+    "size": [
+      497,
+      395
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "1272126677453747966",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_5",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_5_2089715968032296481.png",
+    "size": [
+      497,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "2089715968032296481",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_7",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_7_2739983507273998087.png",
+    "size": [
+      497,
+      396
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "2739983507273998087",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_0",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_0_4066728394841023790.png",
+    "size": [
+      494,
+      394
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "4066728394841023790",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_13",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_13_5424477886748193543.png",
+    "size": [
+      500,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "5424477886748193543",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_2",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_2_5964841872951091215.png",
+    "size": [
+      490,
+      395
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "5964841872951091215",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "main_14",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_14_6045979168033372326.png",
+    "size": [
+      502,
+      397
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "6045979168033372326",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "all_clear_2025",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\all_clear_2025_6344845831053640894.png",
+    "size": [
+      503,
+      491
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_main_mission_bg_0.ab",
+    "pathId": "6344845831053640894",
+    "sha256": "67db55c7d940121563836108be9a74d2a62c3944f6f74f650604629345ca34fc"
+  },
+  {
+    "name": "pic_rogue_5",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\pic_rogue_5_-4718376361836425509.png",
+    "size": [
+      1280,
+      720
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_special_operator_board_bg_0.ab",
+    "pathId": "-4718376361836425509",
+    "sha256": "209f438933699f04d87ee12a1fb0c8105ee597244681ca7ec23ef79c8daa157f"
+  },
+  {
+    "name": "main_9",
+    "file": "E:\\codex\\2026-10-21\\e-codex-2026-10-08-8\\work\\ui_probe\\main_9_7550965655471404101.png",
+    "size": [
+      915,
+      761
+    ],
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\spritepack\\ui_zone_home_theme_main_9.ab",
+    "pathId": "7550965655471404101",
+    "sha256": "c1856e37f7e7b78fc1da01bf9e36026ff1a1d7104845cb831756180e3fb67465"
+  }
+]

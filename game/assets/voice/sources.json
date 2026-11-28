@@ -1,0 +1,1042 @@
+[
+  {
+    "role": "amiya",
+    "clip": "CN_028",
+    "file": "assets\\voice\\amiya\\cn_028.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-8297820433624446549",
+    "sha256": "796b93b27984b01b83f14b67165148691b3940d6220c1f7f0e5cd8e7805693a6"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_036",
+    "file": "assets\\voice\\amiya\\cn_036.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-8053294164148160720",
+    "sha256": "1a1fb9ef57529d0c390313d6f7332cf9aab19e30ee9c60afd28a96ecbf1dfe33"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_034",
+    "file": "assets\\voice\\amiya\\cn_034.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-5833261215740412197",
+    "sha256": "bcbaaa4ef276ec883ab220d46ac124f2cd3e819d357d7c7a20159f396a4eac2c"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_031",
+    "file": "assets\\voice\\amiya\\cn_031.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-2820207176371447352",
+    "sha256": "f0e461de90d6dc897f30469d58c88ad9287d8ef4a5ad45aaef28bcd59b52360d"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_001",
+    "file": "assets\\voice\\amiya\\cn_001.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-2042206739368766026",
+    "sha256": "1f2943f67ec829228854fad9086af89f26a068dff4c3f907a08782b2cb56c08b"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_026",
+    "file": "assets\\voice\\amiya\\cn_026.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-999038431327668454",
+    "sha256": "df13eb066decbe5f49e2606a1117c083923129a998f768d9ec94bf5368d0f4c4"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_027",
+    "file": "assets\\voice\\amiya\\cn_027.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "-159029742988043968",
+    "sha256": "d894dce90c979ce2ea2ee8f4d0e9f288fe1e7f8033c245cec8ef2226a1c4408a"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_024",
+    "file": "assets\\voice\\amiya\\cn_024.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "636635519228489104",
+    "sha256": "b998d3311f6c860d5fd6198c1ff726fd92698c53393f6497de967743b23723fd"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_032",
+    "file": "assets\\voice\\amiya\\cn_032.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "2889375144086143997",
+    "sha256": "348799c0b02f37e6bda3587df671b783e27f845e9d33d4fb7bc82fe099030827"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_025",
+    "file": "assets\\voice\\amiya\\cn_025.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "5142991009038003758",
+    "sha256": "af709dc1b6442f89946827a1d49b03c8172af0b82ab144ad1df8e9ba6702ee27"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_033",
+    "file": "assets\\voice\\amiya\\cn_033.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "5433153287681218242",
+    "sha256": "d487b53e7604c65f26103aeab72588671173047739f52f81cc946a782dbba614"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_023",
+    "file": "assets\\voice\\amiya\\cn_023.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "6066095169557807631",
+    "sha256": "92f57514631a9ed9ae153220c9d0c6557fd5175212cc1b6af24e243195a9b767"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_030",
+    "file": "assets\\voice\\amiya\\cn_030.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "6568895507932966755",
+    "sha256": "e5afbb1e3c2f005c0200462f0717f057a7a10b7a259b807dfc459951cfb397e7"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_029",
+    "file": "assets\\voice\\amiya\\cn_029.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "8907662277272594382",
+    "sha256": "005879a3edc8028f1d3213eb8f2fe1e940e9921c539932556a9b9675c41d8b8d"
+  },
+  {
+    "role": "amiya",
+    "clip": "CN_037",
+    "file": "assets\\voice\\amiya\\cn_037.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "path_id": "9027177525765976038",
+    "sha256": "cb6481097df76129bc634278a904af02b339c991272b18af221072630042049f"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_024",
+    "file": "assets\\voice\\kaltsit\\cn_024.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "-8139948881036339528",
+    "sha256": "3e9cb2b7c95ce92cb6ff25bec10d9c49f1731b449aff7b91fb52cae871e34f83"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_023",
+    "file": "assets\\voice\\kaltsit\\cn_023.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "-6886535012478936475",
+    "sha256": "87dc723d2f33a3af75d185ee40a6462e9a40cdc0f43467c1a8e6b8865d7225f0"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_030",
+    "file": "assets\\voice\\kaltsit\\cn_030.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "-6282425920149730099",
+    "sha256": "f9712d07d7b7960abcaad85df2feaea75479da467fee6e66d6566f879c40d5ba"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_031",
+    "file": "assets\\voice\\kaltsit\\cn_031.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "-4374827115779667906",
+    "sha256": "88e7de5848184b1ac8a498d9472e8b40d364ceb38e5b33102c042f11172cca14"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_037",
+    "file": "assets\\voice\\kaltsit\\cn_037.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "-2962486605972729987",
+    "sha256": "38de568fb582bc8a465189b51c033e2726bd3b2b27f30ea4a37c2b661516105d"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_028",
+    "file": "assets\\voice\\kaltsit\\cn_028.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "-2037852354807217076",
+    "sha256": "439205581332b247101d534e4555370a52e5c1ae4da95bbabcf765d8fa423454"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_033",
+    "file": "assets\\voice\\kaltsit\\cn_033.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "2066611952613823127",
+    "sha256": "a36af4a0e4786b837fa5c1112771d5e678124993154a47b45a39d96dcada72cd"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_026",
+    "file": "assets\\voice\\kaltsit\\cn_026.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "2273387285208495277",
+    "sha256": "b03fa05a86b273549002d21253fe03e1cc325632f366f4f2866d2fcb1fd3f746"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_034",
+    "file": "assets\\voice\\kaltsit\\cn_034.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "3160780609152410144",
+    "sha256": "fb31ab27474a5ae2807c643adfbb5f31afb2734ef21648cbe5caee6c00f87e94"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_027",
+    "file": "assets\\voice\\kaltsit\\cn_027.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "4315161737604664910",
+    "sha256": "9759ebf09b3015ecf4516dae034f830f413ad0dc66bafa3a7c0caa306ba65093"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_029",
+    "file": "assets\\voice\\kaltsit\\cn_029.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "4494620160390997668",
+    "sha256": "6a27d671dea143096153438676e2f88969ea837c019abf0dd273909fb3455c7c"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_032",
+    "file": "assets\\voice\\kaltsit\\cn_032.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "5711091280787703847",
+    "sha256": "e934cfae5411a3df6a05adfbe1e709b3285c9332478f2d52a40f587600272ff2"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_036",
+    "file": "assets\\voice\\kaltsit\\cn_036.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "7806359417609142256",
+    "sha256": "3340138200c54fc011e98a31a04a1529d9a41bc7304aaca6ed551b5d127b3132"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_001",
+    "file": "assets\\voice\\kaltsit\\cn_001.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "7833909107035473019",
+    "sha256": "ad3567cf5abdbf29803e5bcfdc5c8f5ad54c7fcf8c7894a0b337e67fb3819758"
+  },
+  {
+    "role": "kaltsit",
+    "clip": "CN_025",
+    "file": "assets\\voice\\kaltsit\\cn_025.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "path_id": "8040062930105788454",
+    "sha256": "09e4f338676fa63d6b5b3594ffa84216112c928724e4a8451d6d0252e891d157"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_037",
+    "file": "assets\\voice\\texas\\cn_037.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-8474320625002989202",
+    "sha256": "d20ffefc8220b6d67dedc1106903ca4b001fd9367a8ed4941efbd1dda618bc8d"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_032",
+    "file": "assets\\voice\\texas\\cn_032.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-7220931394265137412",
+    "sha256": "9506a324aa6a97164d29969eb0a00aed317f9dde2a2c27f68fbab3e8ef217ff6"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_030",
+    "file": "assets\\voice\\texas\\cn_030.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-6200899890960185858",
+    "sha256": "6687277f1ccad685f4a7de8e3c6e0b798bb6f9ddbdf81d49e08e2a8f98f2210e"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_034",
+    "file": "assets\\voice\\texas\\cn_034.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-5736582071744379910",
+    "sha256": "040e515f8e0096fcd8291274f5f0331f1f82cb787a53abd09623cdb2e2fe4121"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_027",
+    "file": "assets\\voice\\texas\\cn_027.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-4594507952358155137",
+    "sha256": "3316b1ec203c3c00cd20b66854fdff0d0a397ce13e0ba4c4cc573a01071338fa"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_031",
+    "file": "assets\\voice\\texas\\cn_031.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-4559724141716314670",
+    "sha256": "859421f31b3ac02b76b30bffb811de2fb9ddbdba3cd906dd9e7a2f7ea5fafb53"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_036",
+    "file": "assets\\voice\\texas\\cn_036.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-3383813162634125054",
+    "sha256": "521e334240e2656b8bca4407abd48223c09f24d4a3356d59742b5130e52c462a"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_025",
+    "file": "assets\\voice\\texas\\cn_025.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-2388664770890805312",
+    "sha256": "e9f43441485a00482585cc444bf893d9dab96f6a3b48b5d2a58b4b7835aec98e"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_028",
+    "file": "assets\\voice\\texas\\cn_028.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "-1435038922035813151",
+    "sha256": "5c0c04285de9e904c576739762751ddd56739309dde66ac4add02291835a6bd3"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_029",
+    "file": "assets\\voice\\texas\\cn_029.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "380030808646237022",
+    "sha256": "97f0d73dd13ce8b5cb2375aa5463c9b39f14e1384f2d389819b0e68a60f24526"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_026",
+    "file": "assets\\voice\\texas\\cn_026.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "598719289193234129",
+    "sha256": "247dfc67d55c1ce3f0609112fb90b0f5aa1b9c85448d6b0097fb47a4f8edea12"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_023",
+    "file": "assets\\voice\\texas\\cn_023.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "2409694301331306789",
+    "sha256": "a092b24db378787e8d36ed8c4b457316fa607804c4f0f75c20df2540dfe04c94"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_001",
+    "file": "assets\\voice\\texas\\cn_001.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "4138354406117200226",
+    "sha256": "0cdd90e18dc306ab52d8eb923a6fb6af2b4b754de76e5f28576256c273d08e0d"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_024",
+    "file": "assets\\voice\\texas\\cn_024.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "8199603377216941486",
+    "sha256": "f2831b305c18bd2e198df2de124e2e3792e148b9b4469317cb1e9483556ffd74"
+  },
+  {
+    "role": "texas",
+    "clip": "CN_033",
+    "file": "assets\\voice\\texas\\cn_033.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "path_id": "8747707673130873005",
+    "sha256": "6a694de4098e7915e56afba828b597bd24f9761a3572e15346068bf3565aab81"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_032",
+    "file": "assets\\voice\\mizuki\\cn_032.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "-5627569943408457936",
+    "sha256": "507996e6120b61687127d50f5b927396c629b47ec3cf411f47f794274ff48a7e"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_023",
+    "file": "assets\\voice\\mizuki\\cn_023.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "-5321932741106371692",
+    "sha256": "002de9e5a8e3642154ecf4a3182570fc1fc32e523e2d7db55b29e64a5febe923"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_033",
+    "file": "assets\\voice\\mizuki\\cn_033.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "-401108283271784557",
+    "sha256": "08709c1bdc9fccabd81f9b0e7851677b7c9f843db6554fc11977fd595f0c9f93"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_030",
+    "file": "assets\\voice\\mizuki\\cn_030.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "826029875946660539",
+    "sha256": "3325d20d99396370efb0a413e66b0218dbb9c4679078c93e2ad13c342d587551"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_037",
+    "file": "assets\\voice\\mizuki\\cn_037.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "2577337340560526737",
+    "sha256": "5ee8708a2109b45e2e0c8b1696aff06292542397eaccc332893c5a6dc28af982"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_029",
+    "file": "assets\\voice\\mizuki\\cn_029.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "3609936549568638673",
+    "sha256": "d5aa8b73094ff017e4bc9fe57368e71f85672679ae89d566addc0d4414a1604e"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_031",
+    "file": "assets\\voice\\mizuki\\cn_031.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "5283580395496919725",
+    "sha256": "fa36ac2d65424c6b2ba65eafb8ec5d48df793d6a8512dbdd36c8495410fd91c0"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_024",
+    "file": "assets\\voice\\mizuki\\cn_024.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "5765589597282175578",
+    "sha256": "49838204de12e712f60e7e0dbd5ee5e611c06a0d1ca8fd76998829005b2f5ab0"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_034",
+    "file": "assets\\voice\\mizuki\\cn_034.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "7293425052868317122",
+    "sha256": "f72090e98298331b2844dbb01b5367b0c84a927abd87dad75ef2d6774ea02b8f"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_027",
+    "file": "assets\\voice\\mizuki\\cn_027.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "7968480679734595264",
+    "sha256": "670c6a553abba5bb6a256ff968f0ba0abf84f07b59555bda53eb7a3cd3399741"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_028",
+    "file": "assets\\voice\\mizuki\\cn_028.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "8091073796539633886",
+    "sha256": "10cdfbf5cf99bbc6b6ba16add173b766d3784fe6f5e1e84931612decf266d186"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_036",
+    "file": "assets\\voice\\mizuki\\cn_036.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "8335267002239302073",
+    "sha256": "3de2aca1113fb6745dac38190043477ed48eff82b56409417f4ac7f551b308c3"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_001",
+    "file": "assets\\voice\\mizuki\\cn_001.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "8538390843873774269",
+    "sha256": "172b8f9f273a001ce93a2eff1e0f3ad8b9c7c4a30794947f57100d232cf4b601"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_025",
+    "file": "assets\\voice\\mizuki\\cn_025.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "8689995230317638483",
+    "sha256": "adde1376a4c4e742a671967bf07c1e1c892aade5929714519f8c1080f9a44a84"
+  },
+  {
+    "role": "mizuki",
+    "clip": "CN_026",
+    "file": "assets\\voice\\mizuki\\cn_026.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "path_id": "8778719821747663291",
+    "sha256": "ec6c51bf63eaecd6becf6421d00669b5a5892dae2e94c6dc16028b19c3824f8c"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_028",
+    "file": "assets\\voice\\exusiai\\cn_028.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "-7834432834128651042",
+    "sha256": "c211b01b6c42040d0787f623d4d8bac9bfcb1a6cd6c1828dcc5903aafe9f51a5"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_032",
+    "file": "assets\\voice\\exusiai\\cn_032.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "-4169344602272915558",
+    "sha256": "6c1cb924b6c2031e6c33907fda2a2f2112213127d383a75309a15d13588b9a7d"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_023",
+    "file": "assets\\voice\\exusiai\\cn_023.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "-3702966779139867373",
+    "sha256": "4f63e8009a8808d1152a1666151125891e4c7d2edfcc1ba7aab2c6852993ad77"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_025",
+    "file": "assets\\voice\\exusiai\\cn_025.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "-2261649304717613672",
+    "sha256": "0b92e682432b0356295ca4cc11ea706732ec4f3ef986087b611f9b10131f378d"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_034",
+    "file": "assets\\voice\\exusiai\\cn_034.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "297337428080422876",
+    "sha256": "31bf2269d53f3307e5714b1d8b0b1bdfa2aa0c02af505de0f1159105026bbdcd"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_037",
+    "file": "assets\\voice\\exusiai\\cn_037.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "1262714842330949338",
+    "sha256": "8882f374d7053f5144b3f4a8c2ff3ce3b00244536ce2e3dfab2878dc42079004"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_030",
+    "file": "assets\\voice\\exusiai\\cn_030.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "2176269259130714377",
+    "sha256": "7610ac7b7f75b5f268a21dbf13cab6547a023b26335b41e0e5373d9ec3d822f8"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_033",
+    "file": "assets\\voice\\exusiai\\cn_033.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "3242237794717539555",
+    "sha256": "99f9134ff982bc1364f9f2f4f98ec3d375c9722e3ed30b067ae88c3f22bc8b92"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_024",
+    "file": "assets\\voice\\exusiai\\cn_024.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "3450275405653394305",
+    "sha256": "d27b18f920a437bd5c7408cf742d3cbcbd40d0321d42684be10c3fda7bc7cce4"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_027",
+    "file": "assets\\voice\\exusiai\\cn_027.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "3593912158255556256",
+    "sha256": "178e0e8a78dec689ad0578e30168ac78de238d174d1b1ceba97e8c3305e9317a"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_031",
+    "file": "assets\\voice\\exusiai\\cn_031.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "4856602173211544714",
+    "sha256": "e3f93df9f1794d308d26e00d244fe6ee16bdcb25e3cc810e90ec9be4f6ab77b6"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_001",
+    "file": "assets\\voice\\exusiai\\cn_001.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "5500096559269985176",
+    "sha256": "c0168fea61b6aeb4466e9eb0ad8e5b7c4a5fc19622108232c6b48ffd79e5069b"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_026",
+    "file": "assets\\voice\\exusiai\\cn_026.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "5506264204541365388",
+    "sha256": "5b8b9d66bd2e6867e59df10366cc5291e96b7006afed2c96963f216600cc0ffd"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_036",
+    "file": "assets\\voice\\exusiai\\cn_036.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "6223974517726204812",
+    "sha256": "5a291187c7fc2e492223c107ddcf8195be50fd0bbcf249140109c3ef172bc001"
+  },
+  {
+    "role": "exusiai",
+    "clip": "CN_029",
+    "file": "assets\\voice\\exusiai\\cn_029.wav",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "path_id": "8817486921697017148",
+    "sha256": "16a26a7252c1e20ca36d4254d21741562268302828e6acf525970a3fdaad85ec"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_019",
+    "id": "-4718577526127882007",
+    "sha256": "8d42d4ad174b7942c9a29abbad8bf8f4e4e75ddb5157835de7759e0867872107",
+    "cue_verified": "BATTLE_START"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_021",
+    "id": "7299668603903308665",
+    "sha256": "fe5ad974ea4a2f7125142df21c418e2eaf09e9629b0b1d0f988436868c2e1002",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_022",
+    "id": "-7416291204666094923",
+    "sha256": "a5b77eeaa810a4a955827c7d4bb88e5f35d65333a2710766e39ce4d29fed3748",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_023",
+    "id": "6066095169557807631",
+    "sha256": "92f57514631a9ed9ae153220c9d0c6557fd5175212cc1b6af24e243195a9b767",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_024",
+    "id": "636635519228489104",
+    "sha256": "b998d3311f6c860d5fd6198c1ff726fd92698c53393f6497de967743b23723fd",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_025",
+    "id": "5142991009038003758",
+    "sha256": "af709dc1b6442f89946827a1d49b03c8172af0b82ab144ad1df8e9ba6702ee27",
+    "cue_verified": "BATTLE_SKILL_1"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_026",
+    "id": "-999038431327668454",
+    "sha256": "df13eb066decbe5f49e2606a1117c083923129a998f768d9ec94bf5368d0f4c4",
+    "cue_verified": "BATTLE_SKILL_2"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_027",
+    "id": "-159029742988043968",
+    "sha256": "d894dce90c979ce2ea2ee8f4d0e9f288fe1e7f8033c245cec8ef2226a1c4408a",
+    "cue_verified": "BATTLE_SKILL_3"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_028",
+    "id": "-8297820433624446549",
+    "sha256": "796b93b27984b01b83f14b67165148691b3940d6220c1f7f0e5cd8e7805693a6",
+    "cue_verified": "BATTLE_SKILL_4"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_030",
+    "id": "6568895507932966755",
+    "sha256": "e5afbb1e3c2f005c0200462f0717f057a7a10b7a259b807dfc459951cfb397e7",
+    "cue_verified": "THREE_STAR"
+  },
+  {
+    "role": "amiya",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_002_amiya.ab",
+    "name": "CN_032",
+    "id": "2889375144086143997",
+    "sha256": "348799c0b02f37e6bda3587df671b783e27f845e9d33d4fb7bc82fe099030827",
+    "cue_verified": "LOSE"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_019",
+    "id": "-4903076104215183530",
+    "sha256": "a15f2ffdd5953ab911a1bfb8d111a56f83a3627a17919b566c0a12ac0628509b",
+    "cue_verified": "BATTLE_START"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_021",
+    "id": "-933558579269857191",
+    "sha256": "866b4e71a443944b5a7e2f3aad80f109337ef6bf351f33fc89625116bd0a6441",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_022",
+    "id": "3992791904997493646",
+    "sha256": "1cd492fa00a895c16948e5ec39c7d673f955ada74a76ca795782a6fde5855a64",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_023",
+    "id": "-6886535012478936475",
+    "sha256": "87dc723d2f33a3af75d185ee40a6462e9a40cdc0f43467c1a8e6b8865d7225f0",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_024",
+    "id": "-8139948881036339528",
+    "sha256": "3e9cb2b7c95ce92cb6ff25bec10d9c49f1731b449aff7b91fb52cae871e34f83",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_025",
+    "id": "8040062930105788454",
+    "sha256": "09e4f338676fa63d6b5b3594ffa84216112c928724e4a8451d6d0252e891d157",
+    "cue_verified": "BATTLE_SKILL_1"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_026",
+    "id": "2273387285208495277",
+    "sha256": "b03fa05a86b273549002d21253fe03e1cc325632f366f4f2866d2fcb1fd3f746",
+    "cue_verified": "BATTLE_SKILL_2"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_027",
+    "id": "4315161737604664910",
+    "sha256": "9759ebf09b3015ecf4516dae034f830f413ad0dc66bafa3a7c0caa306ba65093",
+    "cue_verified": "BATTLE_SKILL_3"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_028",
+    "id": "-2037852354807217076",
+    "sha256": "439205581332b247101d534e4555370a52e5c1ae4da95bbabcf765d8fa423454",
+    "cue_verified": "BATTLE_SKILL_4"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_030",
+    "id": "-6282425920149730099",
+    "sha256": "f9712d07d7b7960abcaad85df2feaea75479da467fee6e66d6566f879c40d5ba",
+    "cue_verified": "THREE_STAR"
+  },
+  {
+    "role": "kaltsit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_003_kalts.ab",
+    "name": "CN_032",
+    "id": "5711091280787703847",
+    "sha256": "e934cfae5411a3df6a05adfbe1e709b3285c9332478f2d52a40f587600272ff2",
+    "cue_verified": "LOSE"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_019",
+    "id": "-7895025415145129506",
+    "sha256": "14d20856745fb3701cc80e8d84f7f971ba812ab62e2efe97d6186bc23f84a357",
+    "cue_verified": "BATTLE_START"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_021",
+    "id": "7147758197525034278",
+    "sha256": "833974c6ea561512bb7dbd46d4b3a9b00b5a50fc0b1f5864198f05eddc43ff81",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_022",
+    "id": "-1989052356761629413",
+    "sha256": "1ee5d48327d455e82c292f5c7ba7fbbd581db4c121707d63b6b96b4345a1f4c9",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_023",
+    "id": "2409694301331306789",
+    "sha256": "a092b24db378787e8d36ed8c4b457316fa607804c4f0f75c20df2540dfe04c94",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_024",
+    "id": "8199603377216941486",
+    "sha256": "f2831b305c18bd2e198df2de124e2e3792e148b9b4469317cb1e9483556ffd74",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_025",
+    "id": "-2388664770890805312",
+    "sha256": "e9f43441485a00482585cc444bf893d9dab96f6a3b48b5d2a58b4b7835aec98e",
+    "cue_verified": "BATTLE_SKILL_1"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_026",
+    "id": "598719289193234129",
+    "sha256": "247dfc67d55c1ce3f0609112fb90b0f5aa1b9c85448d6b0097fb47a4f8edea12",
+    "cue_verified": "BATTLE_SKILL_2"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_027",
+    "id": "-4594507952358155137",
+    "sha256": "3316b1ec203c3c00cd20b66854fdff0d0a397ce13e0ba4c4cc573a01071338fa",
+    "cue_verified": "BATTLE_SKILL_3"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_028",
+    "id": "-1435038922035813151",
+    "sha256": "5c0c04285de9e904c576739762751ddd56739309dde66ac4add02291835a6bd3",
+    "cue_verified": "BATTLE_SKILL_4"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_030",
+    "id": "-6200899890960185858",
+    "sha256": "6687277f1ccad685f4a7de8e3c6e0b798bb6f9ddbdf81d49e08e2a8f98f2210e",
+    "cue_verified": "THREE_STAR"
+  },
+  {
+    "role": "texas",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_1028_texas2.ab",
+    "name": "CN_032",
+    "id": "-7220931394265137412",
+    "sha256": "9506a324aa6a97164d29969eb0a00aed317f9dde2a2c27f68fbab3e8ef217ff6",
+    "cue_verified": "LOSE"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_019",
+    "id": "-111157437854827653",
+    "sha256": "936f57c5f6ca441cf8c573829ede67ff5cc7aa0e559095b89e544b218b1f1757",
+    "cue_verified": "BATTLE_START"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_021",
+    "id": "4890484390639584312",
+    "sha256": "9dcd50a7edb78c7ea587f247f3e8d0c74301505b78e38805a0769434dec9ea65",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_022",
+    "id": "-469294935564382862",
+    "sha256": "f8eba8eccc2e8fd234dfb1aff00a827c3177c12ee2ca897ea338a0e72e49c59a",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_023",
+    "id": "-5321932741106371692",
+    "sha256": "002de9e5a8e3642154ecf4a3182570fc1fc32e523e2d7db55b29e64a5febe923",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_024",
+    "id": "5765589597282175578",
+    "sha256": "49838204de12e712f60e7e0dbd5ee5e611c06a0d1ca8fd76998829005b2f5ab0",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_025",
+    "id": "8689995230317638483",
+    "sha256": "adde1376a4c4e742a671967bf07c1e1c892aade5929714519f8c1080f9a44a84",
+    "cue_verified": "BATTLE_SKILL_1"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_026",
+    "id": "8778719821747663291",
+    "sha256": "ec6c51bf63eaecd6becf6421d00669b5a5892dae2e94c6dc16028b19c3824f8c",
+    "cue_verified": "BATTLE_SKILL_2"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_027",
+    "id": "7968480679734595264",
+    "sha256": "670c6a553abba5bb6a256ff968f0ba0abf84f07b59555bda53eb7a3cd3399741",
+    "cue_verified": "BATTLE_SKILL_3"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_028",
+    "id": "8091073796539633886",
+    "sha256": "10cdfbf5cf99bbc6b6ba16add173b766d3784fe6f5e1e84931612decf266d186",
+    "cue_verified": "BATTLE_SKILL_4"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_030",
+    "id": "826029875946660539",
+    "sha256": "3325d20d99396370efb0a413e66b0218dbb9c4679078c93e2ad13c342d587551",
+    "cue_verified": "THREE_STAR"
+  },
+  {
+    "role": "mizuki",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_437_mizuki.ab",
+    "name": "CN_032",
+    "id": "-5627569943408457936",
+    "sha256": "507996e6120b61687127d50f5b927396c629b47ec3cf411f47f794274ff48a7e",
+    "cue_verified": "LOSE"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_019",
+    "id": "-2028885228380480769",
+    "sha256": "7c22a37dc4fda5dadbca757a1ca4370b964c24028e1068275cefb64f79bf563a",
+    "cue_verified": "BATTLE_START"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_021",
+    "id": "-1374019854222742898",
+    "sha256": "d98faa11f4db34c59f8786ae8fc717f0c5153576d9bab446ecd32d57242504d9",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_022",
+    "id": "429207984271797978",
+    "sha256": "5891e5630e4d853ea76835503978d196fc8facba669a18311abdc53567bcd97a",
+    "cue_verified": "BATTLE_SELECT"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_023",
+    "id": "-3702966779139867373",
+    "sha256": "4f63e8009a8808d1152a1666151125891e4c7d2edfcc1ba7aab2c6852993ad77",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_024",
+    "id": "3450275405653394305",
+    "sha256": "d27b18f920a437bd5c7408cf742d3cbcbd40d0321d42684be10c3fda7bc7cce4",
+    "cue_verified": "BATTLE_PLACE"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_025",
+    "id": "-2261649304717613672",
+    "sha256": "0b92e682432b0356295ca4cc11ea706732ec4f3ef986087b611f9b10131f378d",
+    "cue_verified": "BATTLE_SKILL_1"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_026",
+    "id": "5506264204541365388",
+    "sha256": "5b8b9d66bd2e6867e59df10366cc5291e96b7006afed2c96963f216600cc0ffd",
+    "cue_verified": "BATTLE_SKILL_2"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_027",
+    "id": "3593912158255556256",
+    "sha256": "178e0e8a78dec689ad0578e30168ac78de238d174d1b1ceba97e8c3305e9317a",
+    "cue_verified": "BATTLE_SKILL_3"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_028",
+    "id": "-7834432834128651042",
+    "sha256": "c211b01b6c42040d0787f623d4d8bac9bfcb1a6cd6c1828dcc5903aafe9f51a5",
+    "cue_verified": "BATTLE_SKILL_4"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_030",
+    "id": "2176269259130714377",
+    "sha256": "7610ac7b7f75b5f268a21dbf13cab6547a023b26335b41e0e5373d9ec3d822f8",
+    "cue_verified": "THREE_STAR"
+  },
+  {
+    "role": "exusiai",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\audio\\sound_beta_2\\voice_cn\\char_103_angel.ab",
+    "name": "CN_032",
+    "id": "-4169344602272915558",
+    "sha256": "6c1cb924b6c2031e6c33907fda2a2f2112213127d383a75309a15d13588b9a7d",
+    "cue_verified": "LOSE"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "furni_gangster_file_01",
+    "file": "models/furni_gangster_file_01_d7f84891.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_gangster.ab",
+    "sha256": "d3d567aa049cb98713c7048a07afda0352a53a0d49c78ca43f0d2ae4c0b1cc84",
+    "displayName": "家族机密档案"
+  },
+  {
+    "name": "furni_rhineLab_folder_T_01",
+    "file": "models/furni_rhineLab_folder_T_01_d56bff84.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_rhinelab.ab",
+    "sha256": "260b7f4dcbc21e575b224e1c862ea0be83830debf8656c6f8f361b8871e768d7",
+    "displayName": "莱茵专用文件夹（左）"
+  }
+]

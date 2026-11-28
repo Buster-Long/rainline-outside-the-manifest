@@ -1,0 +1,62 @@
+[
+  {
+    "character": "texas",
+    "sprite": "char_1028_texas2_1",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\chararts\\char_1028_texas2.ab",
+    "pathId": "-8273031698008877040",
+    "sha256": "02a7e9df7d3e1d81de2cad191f9acf3b7bff97220fc9dc0228e3facd1f9211c6",
+    "processing": "UnityPy Sprite image, proportional thumbnail max 1400x1600",
+    "size": [
+      1191,
+      1600
+    ]
+  },
+  {
+    "character": "amiya",
+    "sprite": "char_002_amiya_1",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\chararts\\char_002_amiya.ab",
+    "pathId": "-4316875370263530944",
+    "sha256": "3ed50d7d972ff07c39231112d76a84621268d3553502dcb90acfebccd8babe3c",
+    "processing": "UnityPy Sprite image, proportional thumbnail max 1400x1600",
+    "size": [
+      646,
+      1305
+    ]
+  },
+  {
+    "character": "kaltsit",
+    "sprite": "char_003_kalts_1",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\chararts\\char_003_kalts.ab",
+    "pathId": "1380353672256797348",
+    "sha256": "6d40429bd6f91088c60367557d1db4ac7e24e2cca81859d7f581a0a5aab974ff",
+    "processing": "UnityPy Sprite image, proportional thumbnail max 1400x1600",
+    "size": [
+      478,
+      1600
+    ]
+  },
+  {
+    "character": "mizuki",
+    "sprite": "char_437_mizuki_1",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\chararts\\char_437_mizuki.ab",
+    "pathId": "-644279213800607478",
+    "sha256": "03e9cb1a10be8b16b7114d235d929842c1f2d0c51386aca339ac1a32a8b50e5d",
+    "processing": "UnityPy Sprite image, proportional thumbnail max 1400x1600",
+    "size": [
+      779,
+      1600
+    ]
+  },
+  {
+    "character": "exusiai",
+    "sprite": "char_103_angel_1",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\chararts\\char_103_angel.ab",
+    "pathId": "-119112722458540795",
+    "sha256": "d55c16b5c27f1cb60c3bab1ea674e28fc05393bdc0a1e2cc6132e4d162c1a491",
+    "processing": "UnityPy Sprite image, proportional thumbnail max 1400x1600",
+    "size": [
+      597,
+      1250
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "furni_warehouse_storageshelf_01",
+    "file": "models/furni_warehouse_storageshelf_01_76137655.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_warehouse.ab",
+    "sha256": "e15d3ce7fbf9bc11897f495f56d33e1ac03178624df6627a510f7a6eea6704bc",
+    "displayName": "大号货架"
+  },
+  {
+    "name": "furni_warehouse_trolley_01",
+    "file": "models/furni_warehouse_trolley_01_11028c68.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_warehouse.ab",
+    "sha256": "297de141f6c6c468052549e562772f20e5dc96d486816b9cc8b02799260dd905",
+    "displayName": "货运推车"
+  },
+  {
+    "name": "furni_HunterInstitute_liftplatform_01",
+    "file": "models/furni_HunterInstitute_liftplatform_01_8dfa3f62.glb",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\building\\diy\\prefabs\\furnitures\\furni_hunterinstitute.ab",
+    "sha256": "d9951bcbf7fd7256bcfd0d256022a617534767ac60d4463d00fb4546ee2a7d9a",
+    "displayName": "自律手术云台"
+  }
+]

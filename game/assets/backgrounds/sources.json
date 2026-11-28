@@ -1,0 +1,35 @@
+[
+  {
+    "size": [
+      2172,
+      724
+    ],
+    "type": "independent_image_generation",
+    "sha256": "8006a8cf899caaf3b5b662e7ad5b509a642d2ccb312cd820eaf6b2006d811bf5",
+    "prompt_record": "docs/03_背景生成请求.md",
+    "original": "exec-e436762d-f028-4745-a84c-dd32a6078501.png",
+    "file": "rain_city.png"
+  },
+  {
+    "size": [
+      2172,
+      724
+    ],
+    "type": "independent_image_generation",
+    "sha256": "941d23e791e8359ad51409b9bf2c83058c6a96ecb27e53dfb97d0f6779ca9bb9",
+    "prompt_record": "docs/03_背景生成请求.md",
+    "original": "exec-6b57e993-28c0-492d-9c28-68519cf184e7.png",
+    "file": "high_viaduct.png"
+  },
+  {
+    "size": [
+      2172,
+      724
+    ],
+    "type": "independent_image_generation",
+    "sha256": "18b83370ef01cfa1752f97defef3f5e970ff2a1b88a47a0e7dc47c4fd0a11b68",
+    "prompt_record": "docs/03_背景生成请求.md",
+    "original": "exec-b48a806d-a829-4bc2-875b-2535ebe38502.png",
+    "file": "last_terminal.png"
+  }
+]

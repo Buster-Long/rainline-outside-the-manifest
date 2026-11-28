@@ -1,0 +1,132 @@
+[
+  {
+    "cue": "shot",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_2.ab",
+    "object": "p_atk_rifle_n",
+    "id": "3946615506311369415",
+    "sha256": "30d161e3ee1ae4c8b1c384a4032a0b87b3a97420cf5f1d5dcb5a5002faca1bbe",
+    "conversion": {
+      "trim_leading_seconds": 0.01401360544217687,
+      "duration_seconds": 0.28,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "816bd36e36b9f9815ab8a7070866bbeb40c12d3c9264a1a0913defbc68e3522f"
+  },
+  {
+    "cue": "slash",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_2.ab",
+    "object": "p_atk_reticentsword_n",
+    "id": "-7203895836346498575",
+    "sha256": "3c620fc0a469522fe48cb9a057dd999462e9f51e7f4b30b0694e3ff993e84463",
+    "conversion": {
+      "trim_leading_seconds": 0.0,
+      "duration_seconds": 0.8765759637188208,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "4c4c97a47728c2afcf62e9c8fcc77673d8233c5f7c8f86bd7e66995111b502ac"
+  },
+  {
+    "cue": "arts",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_2.ab",
+    "object": "p_atk_purplemag_n",
+    "id": "1977033214013315116",
+    "sha256": "95b1e44eb960b99f8aa7e9b50dfd80c999dc82d30a7866c04c70b592f3e8e769",
+    "conversion": {
+      "trim_leading_seconds": 0.0,
+      "duration_seconds": 0.39816326530612245,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "2d2441bb0ea1764c2c8d0b8ea413e0176a0cc68f98631508900668c100f62e91"
+  },
+  {
+    "cue": "tide",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_3.ab",
+    "object": "p_atk_tentacle_n",
+    "id": "-6141878750188230963",
+    "sha256": "2bc02a17640e8d1e3654653d2388203a70fb696a2b7ece1f1752185415f21014",
+    "conversion": {
+      "trim_leading_seconds": 0.0,
+      "duration_seconds": 0.3180045351473923,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "87fea08faeeb0af3bc34a32ee7ce488c7ece3afd66043a1784b6740636ff5bf4"
+  },
+  {
+    "cue": "heal",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_1.ab",
+    "object": "p_atk_heal_n",
+    "id": "8498260859827396449",
+    "sha256": "7727dd5591cd8c45894f3c0bf29c06d3e130091494384a9ced422cb6e7f112d0",
+    "conversion": {
+      "trim_leading_seconds": 0.0,
+      "duration_seconds": 0.5824943310657597,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "cfc0eb89cbf6848b36dc29a53de2b7d6847a9f41b7b6d4bfdb0835733b478247"
+  },
+  {
+    "cue": "hit",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_imp_2.ab",
+    "object": "p_imp_rifle_n",
+    "id": "-6139301155549088281",
+    "sha256": "0438c99859df301b4d512840b2d43f6631e3266df6afd166c01c093c616d3de0",
+    "conversion": {
+      "trim_leading_seconds": 0.027687074829931973,
+      "duration_seconds": 0.32,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "349a636bcd197008e07d5a3f4131afe208389c31931712c2ca70e1f39a022a61"
+  },
+  {
+    "cue": "enemy_shot",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_2.ab",
+    "object": "p_atk_rifle_s",
+    "id": "384191701064208252",
+    "sha256": "81519c6500461805e0e724ba98862c77eac262dc76407065d4f307a138ece181",
+    "conversion": {
+      "trim_leading_seconds": 0.0,
+      "duration_seconds": 0.28,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "0191ac4d12a2e76ef453db040a2e70f2ad33488f2da01946c63c1b7d1394014d"
+  },
+  {
+    "cue": "enemy_slash",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_3.ab",
+    "object": "p_atk_sword_n",
+    "id": "8810989736251013682",
+    "sha256": "057e49dabb6d06af343908a59cf658b0f1a5e6888694ae7578fbc57e95303d7d",
+    "conversion": {
+      "trim_leading_seconds": 0.022290249433106576,
+      "duration_seconds": 0.33791383219954646,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "dd8fee53246dc3592b2f4b10acf2d4b79940f3c53ca120374cfda48f04c95841"
+  },
+  {
+    "cue": "mon3tr",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_atk_2.ab",
+    "object": "p_atk_Mon3tr_n",
+    "id": "294452649185300443",
+    "sha256": "4c78e9aa01ba2f36f12574e29e8a3452b433a63af353a68cee8b5769d509a1b7",
+    "conversion": {
+      "trim_leading_seconds": 0.0,
+      "duration_seconds": 1.138140589569161,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "1b5281995311202afaae144c1860a5e4c463bf888080153694d612ba2439c5f6"
+  },
+  {
+    "cue": "special",
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\audio\\sound_beta_2\\player\\p_skill_2.ab",
+    "object": "p_skill_chimera",
+    "id": "-782710947325906398",
+    "sha256": "80dca9818d01fed83f19513267551608023b0e3a0558e05ddf37f6d9be61f3ec",
+    "conversion": {
+      "trim_leading_seconds": 0.007414965986394558,
+      "duration_seconds": 1.6986848072562357,
+      "tail_fade_seconds": 0.024988662131519273
+    },
+    "deployed_sha256": "3fd63765a7ef683c046978db86c674599a2d5e8f6b0bb3896a8b9f53e87909cb"
+  }
+]

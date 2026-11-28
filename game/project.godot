@@ -1,0 +1,26 @@
+; Editable Godot 4 project. Main scene is intentionally compact; levels are data driven.
+config_version=5
+
+[application]
+config/name="雨线：名单之外"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/雨线：折返协议"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/description="非商业明日方舟同人横版动作游戏 / RAINLINE: OUTSIDE THE MANIFEST"
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.025, 0.065, 0.09, 1)
+
+[audio]
+driver/enable_input=false

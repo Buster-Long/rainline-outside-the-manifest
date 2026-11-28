@@ -1,0 +1,1780 @@
+{
+  "texas2_skill_02_start": {
+    "name": "texas2_skill_02_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [
+      "texas2_skill_01_start_01"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      229,
+      108
+    ],
+    "pivot": [
+      111,
+      89
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\texas2.ab",
+    "source_sha256": "cbd052d5111b61d253c4699b104353c2790194701ff4e3e4a7c8a2fc2a00be52",
+    "native_root": "texas2_skill_02_start",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "texas2_attack_01_start": {
+    "name": "texas2_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [
+      "texas2_attack_01_start"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      190,
+      151
+    ],
+    "pivot": [
+      92,
+      120
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\texas2.ab",
+    "source_sha256": "cbd052d5111b61d253c4699b104353c2790194701ff4e3e4a7c8a2fc2a00be52",
+    "native_root": "texas2_attack_01_start",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "texas2_skill_02_hit": {
+    "name": "texas2_skill_02_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 9,
+    "layers": 6,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      334,
+      237
+    ],
+    "pivot": [
+      78,
+      161
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\texas2.ab",
+    "source_sha256": "cbd052d5111b61d253c4699b104353c2790194701ff4e3e4a7c8a2fc2a00be52",
+    "native_root": "texas2_skill_02_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "mizuki_attack_01_start": {
+    "name": "mizuki_attack_01_start",
+    "duration": 1.1,
+    "count": 33,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 19,
+    "layers": 13,
+    "clips": [],
+    "columns": 8,
+    "rows": 5,
+    "cell": [
+      217,
+      259
+    ],
+    "pivot": [
+      117,
+      240
+    ],
+    "first_visible": 2,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\mizuki.ab",
+    "source_sha256": "6ebc2cb6ad5b58d794104d70b767762326d315afb6ff476bb183f193c1c727d0",
+    "native_root": "mizuki_attack_01_start",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "mizuki_attack_01_hit": {
+    "name": "mizuki_attack_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 11,
+    "layers": 8,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      365,
+      271
+    ],
+    "pivot": [
+      109,
+      218
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\mizuki.ab",
+    "source_sha256": "6ebc2cb6ad5b58d794104d70b767762326d315afb6ff476bb183f193c1c727d0",
+    "native_root": "mizuki_attack_01_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "mizuki_skill_02_start": {
+    "name": "mizuki_skill_02_start",
+    "duration": 1.1,
+    "count": 33,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 27,
+    "layers": 20,
+    "clips": [
+      "mizuki_skill_02_start"
+    ],
+    "columns": 8,
+    "rows": 5,
+    "cell": [
+      477,
+      384
+    ],
+    "pivot": [
+      253,
+      240
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\mizuki.ab",
+    "source_sha256": "6ebc2cb6ad5b58d794104d70b767762326d315afb6ff476bb183f193c1c727d0",
+    "native_root": "mizuki_skill_02_start",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "angle_attack_01_start": {
+    "name": "angle_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      118,
+      56
+    ],
+    "pivot": [
+      22,
+      32
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\angle.ab",
+    "source_sha256": "4a0f4e1dcfe96cefc013923e9f47eeb174f0c3ba01e4b901ca13a8c180b08c7f",
+    "native_root": "angle_attack_01_start",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "angle_attack_01_hit": {
+    "name": "angle_attack_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      109,
+      85
+    ],
+    "pivot": [
+      52,
+      36
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\angle.ab",
+    "source_sha256": "4a0f4e1dcfe96cefc013923e9f47eeb174f0c3ba01e4b901ca13a8c180b08c7f",
+    "native_root": "angle_attack_01_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "angle_attack_02_hit": {
+    "name": "angle_attack_02_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      303,
+      283
+    ],
+    "pivot": [
+      52,
+      240
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\angle.ab",
+    "source_sha256": "4a0f4e1dcfe96cefc013923e9f47eeb174f0c3ba01e4b901ca13a8c180b08c7f",
+    "native_root": "angle_attack_02_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "angle_skill_03_buff": {
+    "name": "angle_skill_03_buff",
+    "duration": 8,
+    "count": 240,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 11,
+    "layers": 8,
+    "clips": [
+      "angle_skill_03_buff_03"
+    ],
+    "columns": 8,
+    "rows": 30,
+    "cell": [
+      104,
+      118
+    ],
+    "pivot": [
+      57,
+      109
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\angle.ab",
+    "source_sha256": "4a0f4e1dcfe96cefc013923e9f47eeb174f0c3ba01e4b901ca13a8c180b08c7f",
+    "native_root": "angle_skill_03_buff",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "angle_skill_01_start": {
+    "name": "angle_skill_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      111,
+      101
+    ],
+    "pivot": [
+      25,
+      76
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\angle.ab",
+    "source_sha256": "4a0f4e1dcfe96cefc013923e9f47eeb174f0c3ba01e4b901ca13a8c180b08c7f",
+    "native_root": "angle_skill_01_start",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "kalts_attack_01_start_boc_6": {
+    "name": "kalts_attack_01_start_boc_6",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 9,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      135,
+      98
+    ],
+    "pivot": [
+      3,
+      119
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\kalts.ab",
+    "source_sha256": "a75be9d96102a8abe5ff6e44b3766b49456f7f49e72729906cec60ec96dfab07",
+    "native_root": "kalts_attack_01_start_boc#6",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "kalts_attack_01_trail_boc_6": {
+    "name": "kalts_attack_01_trail_boc_6",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 13,
+    "layers": 9,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      73,
+      54
+    ],
+    "pivot": [
+      40,
+      27
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\kalts.ab",
+    "source_sha256": "a75be9d96102a8abe5ff6e44b3766b49456f7f49e72729906cec60ec96dfab07",
+    "native_root": "kalts_attack_01_trail_boc#6",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "kalts_attack_01_hit_boc_6": {
+    "name": "kalts_attack_01_hit_boc_6",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 13,
+    "layers": 10,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      114,
+      155
+    ],
+    "pivot": [
+      57,
+      81
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\kalts.ab",
+    "source_sha256": "a75be9d96102a8abe5ff6e44b3766b49456f7f49e72729906cec60ec96dfab07",
+    "native_root": "kalts_attack_01_hit_boc#6",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_attack_01_start_yuan": {
+    "name": "amiya_attack_01_start_yuan",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 5,
+    "layers": 2,
+    "clips": [
+      "amiya_attack_01_start"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      109,
+      283
+    ],
+    "pivot": [
+      70,
+      240
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_attack_01_start_yuan",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_attack_01_trail": {
+    "name": "amiya_attack_01_trail",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      40,
+      39
+    ],
+    "pivot": [
+      20,
+      19.5
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_attack_01_trail",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_attack_01_hit": {
+    "name": "amiya_attack_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      241,
+      278
+    ],
+    "pivot": [
+      107,
+      240
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_attack_01_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_skill_02_buff": {
+    "name": "amiya_skill_02_buff",
+    "duration": 2,
+    "count": 60,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [
+      "amiya_skill_02_buff_02"
+    ],
+    "columns": 8,
+    "rows": 8,
+    "cell": [
+      101,
+      124
+    ],
+    "pivot": [
+      74,
+      129
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_skill_02_buff",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_skill_02_hit": {
+    "name": "amiya_skill_02_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      335,
+      290
+    ],
+    "pivot": [
+      104,
+      240
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_skill_02_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_skill_03_trail": {
+    "name": "amiya_skill_03_trail",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 13,
+    "layers": 10,
+    "clips": [
+      "amiya_skill_03_trail"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      261,
+      81
+    ],
+    "pivot": [
+      129,
+      40
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_skill_03_trail",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "amiya_skill_03_buff": {
+    "name": "amiya_skill_03_buff",
+    "duration": 2,
+    "count": 60,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 10,
+    "layers": 7,
+    "clips": [
+      "amiya_skill_03_buff"
+    ],
+    "columns": 8,
+    "rows": 8,
+    "cell": [
+      157,
+      135
+    ],
+    "pivot": [
+      114,
+      133
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\amiya.ab",
+    "source_sha256": "87a0e3eed5eb82d1be1a518a43f07bc509fab19cd8f8745d0138378eec236dd0",
+    "native_root": "amiya_skill_03_buff",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "monstr_attack_start_01": {
+    "name": "monstr_attack_start_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 9,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      63,
+      61
+    ],
+    "pivot": [
+      59,
+      127
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\monstr.ab",
+    "source_sha256": "9fd534430acea863467e136f40434d946c3336784a41e2ebccb665ecdf8e1267",
+    "native_root": "monstr_attack_start_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "monstr_attack_hit_01": {
+    "name": "monstr_attack_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 12,
+    "layers": 9,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      120,
+      119
+    ],
+    "pivot": [
+      60,
+      60
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\monstr.ab",
+    "source_sha256": "9fd534430acea863467e136f40434d946c3336784a41e2ebccb665ecdf8e1267",
+    "native_root": "monstr_attack_hit_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "monstr_skill_03_hit": {
+    "name": "monstr_skill_03_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 19,
+    "layers": 16,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      485,
+      375
+    ],
+    "pivot": [
+      231,
+      235
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\monstr.ab",
+    "source_sha256": "9fd534430acea863467e136f40434d946c3336784a41e2ebccb665ecdf8e1267",
+    "native_root": "monstr_skill_03_hit",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "monstr_skill_03_buff_01": {
+    "name": "monstr_skill_03_buff_01",
+    "duration": 2,
+    "count": 60,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [
+      "monstr_skill_03_buff_01"
+    ],
+    "columns": 8,
+    "rows": 8,
+    "cell": [
+      131,
+      47
+    ],
+    "pivot": [
+      57,
+      32
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\monstr.ab",
+    "source_sha256": "9fd534430acea863467e136f40434d946c3336784a41e2ebccb665ecdf8e1267",
+    "native_root": "monstr_skill_03_buff_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_hit_01": {
+    "name": "common_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      256,
+      158
+    ],
+    "pivot": [
+      100,
+      38
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_hit_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_enemy_hit_01": {
+    "name": "common_enemy_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 5,
+    "layers": 2,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      127,
+      139
+    ],
+    "pivot": [
+      57,
+      69
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_enemy_hit_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_cuting_hit_01": {
+    "name": "common_cuting_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      230,
+      226
+    ],
+    "pivot": [
+      30,
+      205
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_cuting_hit_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_block_01": {
+    "name": "common_block_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 5,
+    "layers": 2,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      32,
+      32
+    ],
+    "pivot": [
+      16,
+      16
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_block_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_refresh_bullet_01": {
+    "name": "common_refresh_bullet_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      123,
+      125
+    ],
+    "pivot": [
+      110,
+      46
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_refresh_bullet_01",
+    "adaptation": "Mizuki uses a low board camera and omits top-down ground quads; other roots use Unity Y-up side camera. Additive layers flattened to RGBA coverage; preserved aspect and original mesh/material animation.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "hammer_attack_01_hit": {
+    "name": "hammer_attack_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      460,
+      303
+    ],
+    "pivot": [
+      204,
+      240
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "native_root": "hammer_attack_01_hit",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "hammer_attack_01_start": {
+    "name": "hammer_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      40,
+      29
+    ],
+    "pivot": [
+      -16,
+      30
+    ],
+    "first_visible": 20,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "native_root": "hammer_attack_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "hammer_skill_01_buff": {
+    "name": "hammer_skill_01_buff",
+    "duration": 2,
+    "count": 60,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 8,
+    "cell": [
+      102,
+      103
+    ],
+    "pivot": [
+      25,
+      47
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "native_root": "hammer_skill_01_buff",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "hammer_skill_01_range": {
+    "name": "hammer_skill_01_range",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 12,
+    "layers": 7,
+    "clips": [
+      "hammer_skill_01_range"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      302,
+      230
+    ],
+    "pivot": [
+      203,
+      86
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\hammer.ab",
+    "source_sha256": "15e895572220a36fa8dff1e5c77b7b42a8691df43ce8b3dc79a141407906b39e",
+    "native_root": "hammer_skill_01_range",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bombd_attack_01_range": {
+    "name": "bombd_attack_01_range",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 15,
+    "layers": 11,
+    "clips": [
+      "bombd_attack_01_range"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      506,
+      384
+    ],
+    "pivot": [
+      256,
+      240
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bombd.ab",
+    "source_sha256": "1fa304270a8422bd24735cd1d1ac4cd0495859eeba5a2c38ed1d17afce78a513",
+    "native_root": "bombd_attack_01_range",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bombd_attack_02_trail": {
+    "name": "bombd_attack_02_trail",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 12,
+    "layers": 8,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      127,
+      294
+    ],
+    "pivot": [
+      88,
+      150
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bombd.ab",
+    "source_sha256": "1fa304270a8422bd24735cd1d1ac4cd0495859eeba5a2c38ed1d17afce78a513",
+    "native_root": "bombd_attack_02_trail",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bombd_attack_02_range": {
+    "name": "bombd_attack_02_range",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 18,
+    "layers": 13,
+    "clips": [
+      "bombd_attack_01_range"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      512,
+      384
+    ],
+    "pivot": [
+      256,
+      240
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bombd.ab",
+    "source_sha256": "1fa304270a8422bd24735cd1d1ac4cd0495859eeba5a2c38ed1d17afce78a513",
+    "native_root": "bombd_attack_02_range",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bombd_attack_01_trail": {
+    "name": "bombd_attack_01_trail",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 11,
+    "layers": 7,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      127,
+      298
+    ],
+    "pivot": [
+      88,
+      154
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bombd.ab",
+    "source_sha256": "1fa304270a8422bd24735cd1d1ac4cd0495859eeba5a2c38ed1d17afce78a513",
+    "native_root": "bombd_attack_01_trail",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bomb_die_01_hit": {
+    "name": "bomb_die_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 12,
+    "layers": 9,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      512,
+      384
+    ],
+    "pivot": [
+      256,
+      240
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bomb.ab",
+    "source_sha256": "7950c501f4dde4aac0a071183a067d73d40da1018f01d3c3de7fad3ad641bb64",
+    "native_root": "bomb_die_01_hit",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bomb_die_01_hit_03": {
+    "name": "bomb_die_01_hit_03",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 4,
+    "layers": 1,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      94,
+      139
+    ],
+    "pivot": [
+      47,
+      72
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bomb.ab",
+    "source_sha256": "7950c501f4dde4aac0a071183a067d73d40da1018f01d3c3de7fad3ad641bb64",
+    "native_root": "bomb_die_01_hit_03",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bomb_attack_01_start": {
+    "name": "bomb_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 5,
+    "layers": 2,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      114,
+      48
+    ],
+    "pivot": [
+      57,
+      24
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bomb.ab",
+    "source_sha256": "7950c501f4dde4aac0a071183a067d73d40da1018f01d3c3de7fad3ad641bb64",
+    "native_root": "bomb_attack_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "bomb_die_01_hit_02": {
+    "name": "bomb_die_01_hit_02",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 4,
+    "layers": 1,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      274,
+      139
+    ],
+    "pivot": [
+      137,
+      70
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\bomb.ab",
+    "source_sha256": "7950c501f4dde4aac0a071183a067d73d40da1018f01d3c3de7fad3ad641bb64",
+    "native_root": "bomb_die_01_hit_02",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "dlancer_attack_01_hit": {
+    "name": "dlancer_attack_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      381,
+      152
+    ],
+    "pivot": [
+      130,
+      112
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\dlancer.ab",
+    "source_sha256": "2cb5d95e38810069758eff93e8a7e4679d1ee2c5a8c6ce7ebb69c6cc6b86343a",
+    "native_root": "dlancer_attack_01_hit",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "dlancer_attack_01_start": {
+    "name": "dlancer_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [
+      "dlancer_attack_01_start"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      384,
+      138
+    ],
+    "pivot": [
+      128,
+      65
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\dlancer.ab",
+    "source_sha256": "2cb5d95e38810069758eff93e8a7e4679d1ee2c5a8c6ce7ebb69c6cc6b86343a",
+    "native_root": "dlancer_attack_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "dlancer_buff_01_start": {
+    "name": "dlancer_buff_01_start",
+    "duration": 2,
+    "count": 60,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [
+      "dlancer_buff_01_start"
+    ],
+    "columns": 8,
+    "rows": 8,
+    "cell": [
+      189,
+      123
+    ],
+    "pivot": [
+      112,
+      59
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\dlancer.ab",
+    "source_sha256": "2cb5d95e38810069758eff93e8a7e4679d1ee2c5a8c6ce7ebb69c6cc6b86343a",
+    "native_root": "dlancer_buff_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "airbomb_attack_01_range": {
+    "name": "airbomb_attack_01_range",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 15,
+    "layers": 12,
+    "clips": [
+      "airbomb_attack_01_range"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      512,
+      384
+    ],
+    "pivot": [
+      256,
+      240
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\airbomb.ab",
+    "source_sha256": "34014f805769e7c1929b86508f2c7ca2d97ceaa66af276f0d600d10bd7d78684",
+    "native_root": "airbomb_attack_01_range",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "airbomb_attack_01_start": {
+    "name": "airbomb_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      40,
+      18
+    ],
+    "pivot": [
+      20,
+      4
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\airbomb.ab",
+    "source_sha256": "34014f805769e7c1929b86508f2c7ca2d97ceaa66af276f0d600d10bd7d78684",
+    "native_root": "airbomb_attack_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "lazerd_attack_02_start": {
+    "name": "lazerd_attack_02_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [
+      "lazerd_attack_02_start"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      113,
+      119
+    ],
+    "pivot": [
+      67,
+      45
+    ],
+    "first_visible": 4,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\lazerd.ab",
+    "source_sha256": "332deac09586951fc75de6fcc640b69251e7d641878f2b008f769030d85c565e",
+    "native_root": "lazerd_attack_02_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "lazerd_attack_02_hit": {
+    "name": "lazerd_attack_02_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      370,
+      304
+    ],
+    "pivot": [
+      175,
+      240
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\lazerd.ab",
+    "source_sha256": "332deac09586951fc75de6fcc640b69251e7d641878f2b008f769030d85c565e",
+    "native_root": "lazerd_attack_02_hit",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "lazerd_attack_01_hit": {
+    "name": "lazerd_attack_01_hit",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      345,
+      286
+    ],
+    "pivot": [
+      140,
+      235
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\lazerd.ab",
+    "source_sha256": "332deac09586951fc75de6fcc640b69251e7d641878f2b008f769030d85c565e",
+    "native_root": "lazerd_attack_01_hit",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "lazerd_attack_01_start": {
+    "name": "lazerd_attack_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [
+      "lazerd_attack_01_start"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      106,
+      106
+    ],
+    "pivot": [
+      58,
+      53
+    ],
+    "first_visible": 5,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\lazerd.ab",
+    "source_sha256": "332deac09586951fc75de6fcc640b69251e7d641878f2b008f769030d85c565e",
+    "native_root": "lazerd_attack_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "dmage_skill_01_start": {
+    "name": "dmage_skill_01_start",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [
+      "dmage_skill_01_start"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      158,
+      84
+    ],
+    "pivot": [
+      46,
+      39
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\dmage.ab",
+    "source_sha256": "9bd81f2a8f39c15bc071353ccb12ccbd9a5cba8009a39887268ddd79c50e410c",
+    "native_root": "dmage_skill_01_start",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "dmage_skill_01_buff": {
+    "name": "dmage_skill_01_buff",
+    "duration": 2,
+    "count": 60,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 4,
+    "layers": 1,
+    "clips": [
+      "dmage_skill_01_buff"
+    ],
+    "columns": 8,
+    "rows": 8,
+    "cell": [
+      82,
+      86
+    ],
+    "pivot": [
+      42,
+      80
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\StreamingAssets\\AB\\Windows\\battle\\prefabs\\effects\\dmage.ab",
+    "source_sha256": "9bd81f2a8f39c15bc071353ccb12ccbd9a5cba8009a39887268ddd79c50e410c",
+    "native_root": "dmage_skill_01_buff",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_trap_warning_01": {
+    "name": "common_trap_warning_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      42,
+      42
+    ],
+    "pivot": [
+      21,
+      41
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_trap_warning_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_magic_trail_01": {
+    "name": "common_magic_trail_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 8,
+    "layers": 5,
+    "clips": [
+      "common_magic_trail_01"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      79,
+      79
+    ],
+    "pivot": [
+      15,
+      61
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_magic_trail_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_magic_hit_01": {
+    "name": "common_magic_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      155,
+      155
+    ],
+    "pivot": [
+      78,
+      77
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_magic_hit_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_ranger_hit_01": {
+    "name": "common_ranger_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 14,
+    "layers": 10,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      234,
+      319
+    ],
+    "pivot": [
+      99,
+      184
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_ranger_hit_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_building_collapse_1": {
+    "name": "common_building_collapse_1",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      33,
+      191
+    ],
+    "pivot": [
+      17,
+      94
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_building_collapse_1",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_building_hit_1": {
+    "name": "common_building_hit_1",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 12,
+    "layers": 9,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      494,
+      384
+    ],
+    "pivot": [
+      238,
+      240
+    ],
+    "first_visible": 1,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_building_hit_1",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_firemagic_hit_01": {
+    "name": "common_firemagic_hit_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 7,
+    "layers": 4,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      502,
+      213
+    ],
+    "pivot": [
+      253,
+      69
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_firemagic_hit_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_enemy_die_01": {
+    "name": "common_enemy_die_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 4,
+    "layers": 1,
+    "clips": [
+      "common_enemy_die_01"
+    ],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      43,
+      212
+    ],
+    "pivot": [
+      22,
+      240
+    ],
+    "first_visible": 6,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_enemy_die_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  },
+  "common_059_sign_enemy_01": {
+    "name": "common_059_sign_enemy_01",
+    "duration": 0.7,
+    "count": 21,
+    "size": [
+      512,
+      384
+    ],
+    "nodes": 6,
+    "layers": 3,
+    "clips": [],
+    "columns": 8,
+    "rows": 3,
+    "cell": [
+      40,
+      34
+    ],
+    "pivot": [
+      20,
+      20
+    ],
+    "first_visible": 0,
+    "source": "E:\\YJ\\Arknights\\Arknights_Data\\PersistentData\\Bundles\\battle\\prefabs\\effects\\common.ab",
+    "source_sha256": "da696d2bc02805ffcb3923f3f7da53143bbb85f7408b3ce4eac54340ac28c13e",
+    "native_root": "common_059_sign_enemy_01",
+    "adaptation": "Native hierarchy, meshes, particle and animation data projected to side camera; blend flattened to RGBA. Trail and LineRenderer fidelity is limited.",
+    "renderer": "work/native05/renderer/bakeFX.js"
+  }
+}
