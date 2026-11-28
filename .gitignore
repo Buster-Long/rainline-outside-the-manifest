@@ -1,5 +1,6 @@
 # Godot's derived data and local runtime
 /game/.godot/
+/godot.exe
 /build/*.exe
 /build/*.pck
 /build/Windows/*.exe

@@ -28,7 +28,7 @@
 从 GitHub 克隆后，可用 Godot 4.7.2 打开 `game/project.godot`，等资源导入完按 **F5** 运行项目。Windows 下也可将下载的 Godot 程序改名为 `godot.exe` 放在仓库根目录，再双击「开始试玩.cmd」。启动器会在首次运行时导入项目资源。[Godot 4.7.2 官方下载](https://godotengine.org/download/archive/4.7.2-stable/)
 
 - **开始行动 / 继续**进入完整主线。
-- **关卡演练**可从机务间或列车旁进入七号货站，也可以直接进入高架线、医疗接驳站或首领战。演练使用独立进度。
+- **关卡演练**可从机务间或列车旁进入七号货站，也可以直接进入高架线、医疗接驳站或首领战。演练使用独立进度。[查看演练菜单](media/practice.webp) · [查看第一幕机务间](media/workshop.webp)
 
 | 功能 | 按键 |
 | --- | --- |
